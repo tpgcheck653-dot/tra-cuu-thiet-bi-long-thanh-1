@@ -1,0 +1,9 @@
+* text=auto
+*.bin binary
+*.pdf binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+# File sinh ra tự động, không tính vào thống kê ngôn ngữ
+ase/vdgs.html linguist-generated=true
+docs/** linguist-vendored

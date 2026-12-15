@@ -1,0 +1,66 @@
+HƯỚNG DẪN SỬ DỤNG VÀ THÊM BẢN VẼ
+
+CẤU TRÚC THƯ MỤC
+  index.html            Trang chính
+  css/style.css         Giao diện, màu sắc
+  js/app.js             Mã xử lý tìm kiếm, bản vẽ, đèn sáng
+  assets/hero.jpg       Ảnh nền đầu trang
+  assets/logo.jpg       Logo
+  data/devices.json     Danh mục thiết bị băng tải ICS
+  data/electrical.json  Danh mục tủ điện và thiết bị điện
+  data/maps.json        Danh sách bản vẽ (mỗi bản vẽ một dòng)
+  data/positions.json   Vị trí từng thiết bị trên bản vẽ (toạ độ 0 đến 1)
+  maps/                 Các ảnh bản vẽ (JPG)
+
+CHẠY THỬ TRÊN MÁY
+  Không bấm đúp index.html. Mở dòng lệnh trong thư mục này và chạy:
+      python -m http.server 8000
+  rồi mở http://localhost:8000 trên trình duyệt.
+
+THÊM BẢN VẼ MỚI (cách dễ, dùng công cụ trong trang)
+  1. Mở trang với đuôi ?admin=1, ví dụ http://localhost:8000/index.html?admin=1
+     (cuối trang xuất hiện khung "Quản trị").
+  2. Chọn ảnh bản vẽ (JPG hoặc PNG, nên là ảnh đã xoay đúng chiều, rộng 2000 đến 2600 px),
+     nhập PLC (nhiều PLC cách nhau dấu phẩy), nhập tên hiển thị, bấm "Thêm bản vẽ".
+  3. Gõ mã một thiết bị thuộc PLC đó, bấm "Đặt vị trí thiết bị này" rồi bấm lên bản vẽ
+     đúng chỗ thiết bị. Trang sẽ phát sáng tại vị trí đó. Lặp lại cho các thiết bị khác.
+  4. Bấm "Tải các ảnh bản vẽ mới", "Tải maps.json", "Tải positions.json".
+  5. Chép ảnh vào thư mục maps/, chép đè maps.json và positions.json vào thư mục data/.
+  6. Đưa cả thư mục lên máy chủ (Cloudflare Pages: Create deployment, kéo thả thư mục).
+
+THÊM BẢN VẼ THỦ CÔNG
+  - Chép ảnh vào maps/, ví dụ maps/khu_1430.jpg
+  - Thêm một mục vào cuối data/maps.json (không xoá hay đổi thứ tự các mục cũ):
+      {"id": 106, "plc": "1430", "title": "Layout 1 · khu 1430", "file": "maps/khu_1430.jpg"}
+    "plc" có thể là danh sách: ["1430","1452"]. "id" phải là số chưa dùng.
+  - Vị trí thiết bị: thêm vào data/positions.json dạng
+      "TB 1430.1.3": [106, 0.4210, 0.5530, 0]
+    gồm: id bản vẽ, x (0 là mép trái, 1 là mép phải), y (0 là mép trên, 1 là mép dưới),
+    và 0 nếu chính xác hoặc 1 nếu chỉ gần đúng (đèn xanh nét đứt).
+  - Thiết bị không có trong positions.json vẫn hiện bản vẽ của PLC, chỉ không có đèn sáng.
+
+CẬP NHẬT DANH MỤC THIẾT BỊ
+  - data/devices.json và data/electrical.json là danh sách các thiết bị.
+    Mỗi thiết bị có các trường như k (mã), p (PLC), kh (khu vực), st (tình trạng)...
+
+LƯU Ý
+  - Vị trí trong positions.json do đọc tự động từ ảnh quét nên có thể lệch.
+  - Bản vẽ và danh mục là tài liệu dự án, kiểm tra quyền chia sẻ trước khi công khai.
+
+[v18] Tra vị trí tủ theo mã PLC: data/plcpos.json (PLC -> danh sách [id bản vẽ, x, y, gần đúng]) được tạo bằng OCR nhãn PLC trên các bản vẽ khu vực. Bấm một thiết bị điện/tủ sẽ sáng đèn tất cả vị trí tìm thấy trên mọi bản vẽ; bản vẽ có vị trí được đánh dấu ●. Vị trí đặt tay trong positions.json vẫn được ưu tiên làm điểm chính.
+
+[v19] Gộp ô tìm kiếm BHS: một ô chung cho băng tải và thiết bị điện/tủ, chỉ còn gợi ý khi gõ. Trang chính: chữ "Tra cứu thiết bị" nhỏ hơn tên trung tâm; nút "Quản lý" ở góc phải mở danh sách 7 hạng mục phát triển (hiện là khung "đang phát triển"). Ảnh đầu trang theo từng hệ: assets/hero.jpg (chính), thang.jpg, bhs.jpg, ase.jpg.
+
+[v21] Menu Quản lý: "Quản lý vật tư thiết bị từng hệ" (danh sách thiết bị theo hệ BHS/Thang/ASE/HVAC, tổng hợp theo loại, lịch sử thay thế từng thiết bị, thêm thiết bị tay, xuất CSV) và "Kế hoạch bảo dưỡng từng hệ thống" (khung hạng mục theo loại thiết bị, chu kỳ, lần gần nhất, tự tính lần kế tiếp và trạng thái). Mã nằm ở js/quanly.js. Dữ liệu người dùng nhập lưu trong trình duyệt (localStorage), có nút Sao lưu/Nạp lại sao lưu.
+
+[v22] Nhãn "Thông số belt" đổi thành "Mã sản phẩm belt". Kết quả tìm thiết bị BHS có nhãn "Chưa thay thế" hoặc "Đã thay thế · ngày" (nhiều lần thì ghi số lần và ngày gần nhất); bấm nhãn để xem hoặc ghi nhận lịch sử thay thế.
+
+[v23] Trang thang: thêm biên bản kiểm định cho EL-1, EL-5, EL-7, EL-9, EL-10, EL-37, PEL-12 (data/kiemdinh.json + docs/kiemdinh/*.pdf). Thẻ trong danh sách có dòng hạn kiểm định, chi tiết có đầy đủ thông tin và nút mở PDF, tìm được theo số biên bản hoặc số chế tạo. Thêm thang khác: thêm một mục vào data/kiemdinh.json và copy PDF vào docs/kiemdinh/.
+
+[v24] Tab "Tài liệu O&M" trong trang BHS: tìm theo từ khóa trong toàn bộ sổ tay O&M (126 tài liệu, data/om_text.json, tải khi bấm tìm), danh mục theo chương, chi tiết băng tải TB/LWC/LRJ/MSO/BF có chip liên kết sang sách bảo trì.
+File PDF KHÔNG nằm trong gói web để web nhẹ. Cách dùng PDF:
+  1) Giải nén OM_pdf_toi_uu.zip vào thư mục web để có docs/om/*.pdf (khoảng 114 MB, đã nén từ 422 MB, mở nhanh từng trang), hoặc
+  2) Đưa PDF lên nơi lưu trữ riêng rồi sửa "base" trong data/om.json thành địa chỉ đó (ví dụ "https://.../om/"), web chỉ còn khoảng 5 MB cho phần O&M.
+Nếu chưa có PDF, tab hiện cảnh báo nhưng tìm kiếm chữ vẫn hoạt động.
+
+[v25] Đã gộp sẵn 126 file PDF O&M đã nén vào docs/om, không cần gói PDF riêng. Muốn nhẹ web thì chuyển PDF sang nơi khác và sửa base trong data/om.json.

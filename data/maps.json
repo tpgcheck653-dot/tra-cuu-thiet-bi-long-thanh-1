@@ -1,0 +1,6107 @@
+[
+ {
+  "id": 0,
+  "plc": "1201",
+  "title": "Layout 1 · nhóm 2 (trang 2)",
+  "file": "maps/map_000.jpg",
+  "pk": [
+   1,
+   0,
+   948555
+  ]
+ },
+ {
+  "id": 1,
+  "plc": "1201",
+  "title": "Layout 2 · nhóm 2 (trang 6)",
+  "file": "maps/map_001.jpg",
+  "pk": [
+   1,
+   948555,
+   911962
+  ]
+ },
+ {
+  "id": 2,
+  "plc": "1211",
+  "title": "Layout 1 · nhóm 8 (trang 3)",
+  "file": "maps/map_002.jpg",
+  "pk": [
+   1,
+   1860517,
+   599581
+  ]
+ },
+ {
+  "id": 3,
+  "plc": "1211",
+  "title": "Layout 2 · nhóm 8 (trang 7)",
+  "file": "maps/map_003.jpg",
+  "pk": [
+   1,
+   2460098,
+   556651
+  ]
+ },
+ {
+  "id": 4,
+  "plc": "1251",
+  "title": "Layout 1 · nhóm 1 (trang 9)",
+  "file": "maps/map_004.jpg",
+  "pk": [
+   1,
+   3016749,
+   628284
+  ]
+ },
+ {
+  "id": 5,
+  "plc": "1251",
+  "title": "Layout 2 · nhóm 1 (trang 13)",
+  "file": "maps/map_005.jpg",
+  "pk": [
+   1,
+   3645033,
+   733020
+  ]
+ },
+ {
+  "id": 6,
+  "plc": "1252",
+  "title": "Layout 1 · nhóm 3 (trang 3)",
+  "file": "maps/map_006.jpg",
+  "pk": [
+   1,
+   4378053,
+   880960
+  ]
+ },
+ {
+  "id": 7,
+  "plc": "1253",
+  "title": "Layout 1 · nhóm 4 (trang 2)",
+  "file": "maps/map_007.jpg",
+  "pk": [
+   1,
+   5259013,
+   660952
+  ]
+ },
+ {
+  "id": 8,
+  "plc": "1253",
+  "title": "Layout 2 · nhóm 4 (trang 6)",
+  "file": "maps/map_008.jpg",
+  "pk": [
+   1,
+   5919965,
+   677042
+  ]
+ },
+ {
+  "id": 9,
+  "plc": "1254",
+  "title": "Layout 1 · nhóm 6 (trang 2)",
+  "file": "maps/map_009.jpg",
+  "pk": [
+   1,
+   6597007,
+   1382244
+  ]
+ },
+ {
+  "id": 10,
+  "plc": "1255",
+  "title": "Layout 1 · nhóm 7 (trang 3)",
+  "file": "maps/map_010.jpg",
+  "pk": [
+   1,
+   7979251,
+   668568
+  ]
+ },
+ {
+  "id": 11,
+  "plc": "1255",
+  "title": "Layout 2 · nhóm 7 (trang 7)",
+  "file": "maps/map_011.jpg",
+  "pk": [
+   1,
+   8647819,
+   656493
+  ]
+ },
+ {
+  "id": 12,
+  "plc": "1256",
+  "title": "Layout 1 · nhóm 9 (trang 2)",
+  "file": "maps/map_012.jpg",
+  "pk": [
+   1,
+   9304312,
+   865864
+  ]
+ },
+ {
+  "id": 13,
+  "plc": "1257",
+  "title": "Layout 1 · nhóm 8 (trang 11)",
+  "file": "maps/map_013.jpg",
+  "pk": [
+   1,
+   10170176,
+   638026
+  ]
+ },
+ {
+  "id": 14,
+  "plc": "1257",
+  "title": "Layout 2 · nhóm 8 (trang 15)",
+  "file": "maps/map_014.jpg",
+  "pk": [
+   1,
+   10808202,
+   612462
+  ]
+ },
+ {
+  "id": 15,
+  "plc": "1258",
+  "title": "Layout 1 · nhóm 9 (trang 6)",
+  "file": "maps/map_015.jpg",
+  "pk": [
+   1,
+   11420664,
+   869895
+  ]
+ },
+ {
+  "id": 16,
+  "plc": "1259",
+  "title": "Layout 1 · nhóm 1 (trang 17)",
+  "file": "maps/map_016.jpg",
+  "pk": [
+   1,
+   12290559,
+   708693
+  ]
+ },
+ {
+  "id": 17,
+  "plc": "1259",
+  "title": "Layout 2 · nhóm 1 (trang 21)",
+  "file": "maps/map_017.jpg",
+  "pk": [
+   1,
+   12999252,
+   558433
+  ]
+ },
+ {
+  "id": 18,
+  "plc": "1260",
+  "title": "Layout 1 · nhóm 9 (trang 10)",
+  "file": "maps/map_018.jpg",
+  "pk": [
+   1,
+   13557685,
+   825834
+  ]
+ },
+ {
+  "id": 19,
+  "plc": "1301",
+  "title": "Layout 1 · nhóm 5 (trang 3)",
+  "file": "maps/map_019.jpg",
+  "pk": [
+   1,
+   14383519,
+   662876
+  ]
+ },
+ {
+  "id": 20,
+  "plc": "1301",
+  "title": "Layout 2 · nhóm 5 (trang 7)",
+  "file": "maps/map_020.jpg",
+  "pk": [
+   1,
+   15046395,
+   624773
+  ]
+ },
+ {
+  "id": 21,
+  "plc": "1302",
+  "title": "Layout 1 · nhóm 6 (trang 6)",
+  "file": "maps/map_021.jpg",
+  "pk": [
+   1,
+   15671168,
+   1201961
+  ]
+ },
+ {
+  "id": 22,
+  "plc": "1302",
+  "title": "Layout 2 · nhóm 6 (trang 10)",
+  "file": "maps/map_022.jpg",
+  "pk": [
+   1,
+   16873129,
+   1066540
+  ]
+ },
+ {
+  "id": 23,
+  "plc": "1303",
+  "title": "Layout 1 · nhóm 1 (trang 25)",
+  "file": "maps/map_023.jpg",
+  "pk": [
+   1,
+   17939669,
+   764208
+  ]
+ },
+ {
+  "id": 24,
+  "plc": "1303",
+  "title": "Layout 1 · nhóm 1 (trang 29)",
+  "file": "maps/map_024.jpg",
+  "pk": [
+   1,
+   18703877,
+   519722
+  ]
+ },
+ {
+  "id": 25,
+  "plc": "1304",
+  "title": "Layout 1 · nhóm 2 (trang 10)",
+  "file": "maps/map_025.jpg",
+  "pk": [
+   1,
+   19223599,
+   604021
+  ]
+ },
+ {
+  "id": 26,
+  "plc": "1304",
+  "title": "Layout 2 · nhóm 2 (trang 14)",
+  "file": "maps/map_026.jpg",
+  "pk": [
+   1,
+   19827620,
+   586303
+  ]
+ },
+ {
+  "id": 27,
+  "plc": "1305",
+  "title": "Layout 1 · nhóm 2 (trang 18)",
+  "file": "maps/map_027.jpg",
+  "pk": [
+   1,
+   20413923,
+   713518
+  ]
+ },
+ {
+  "id": 28,
+  "plc": "1305",
+  "title": "Layout 2 · nhóm 2 (trang 22)",
+  "file": "maps/map_028.jpg",
+  "pk": [
+   1,
+   21127441,
+   687320
+  ]
+ },
+ {
+  "id": 29,
+  "plc": "1306",
+  "title": "Layout 1 · nhóm 8 (trang 19)",
+  "file": "maps/map_029.jpg",
+  "pk": [
+   1,
+   21814761,
+   651803
+  ]
+ },
+ {
+  "id": 30,
+  "plc": "1306",
+  "title": "Layout 2 · nhóm 8 (trang 23)",
+  "file": "maps/map_030.jpg",
+  "pk": [
+   1,
+   22466564,
+   639578
+  ]
+ },
+ {
+  "id": 31,
+  "plc": "1307",
+  "title": "Layout 1 · nhóm 9 (trang 14)",
+  "file": "maps/map_031.jpg",
+  "pk": [
+   1,
+   23106142,
+   768336
+  ]
+ },
+ {
+  "id": 32,
+  "plc": "1307",
+  "title": "Layout 2 · nhóm 9 (trang 18)",
+  "file": "maps/map_032.jpg",
+  "pk": [
+   2,
+   0,
+   688059
+  ]
+ },
+ {
+  "id": 33,
+  "plc": "1308",
+  "title": "Layout 1 · nhóm 8 (trang 27)",
+  "file": "maps/map_033.jpg",
+  "pk": [
+   2,
+   688059,
+   746268
+  ]
+ },
+ {
+  "id": 34,
+  "plc": "1308",
+  "title": "Layout 2 · nhóm 8 (trang 31)",
+  "file": "maps/map_034.jpg",
+  "pk": [
+   2,
+   1434327,
+   497045
+  ]
+ },
+ {
+  "id": 35,
+  "plc": "1309",
+  "title": "Layout 1 · nhóm 9 (trang 22)",
+  "file": "maps/map_035.jpg",
+  "pk": [
+   2,
+   1931372,
+   767831
+  ]
+ },
+ {
+  "id": 36,
+  "plc": "1310",
+  "title": "Layout 1 · nhóm 8 (trang 35)",
+  "file": "maps/map_036.jpg",
+  "pk": [
+   2,
+   2699203,
+   1096318
+  ]
+ },
+ {
+  "id": 37,
+  "plc": "1310",
+  "title": "Layout 2 · nhóm 8 (trang 39)",
+  "file": "maps/map_037.jpg",
+  "pk": [
+   2,
+   3795521,
+   711805
+  ]
+ },
+ {
+  "id": 38,
+  "plc": "1351",
+  "title": "Layout 1 · nhóm 2 (trang 26)",
+  "file": "maps/map_038.jpg",
+  "pk": [
+   2,
+   4507326,
+   1308281
+  ]
+ },
+ {
+  "id": 39,
+  "plc": "1351",
+  "title": "Layout 2 · nhóm 2 (trang 30)",
+  "file": "maps/map_039.jpg",
+  "pk": [
+   2,
+   5815607,
+   924137
+  ]
+ },
+ {
+  "id": 40,
+  "plc": "1352",
+  "title": "Layout 1 · nhóm 2 (trang 34)",
+  "file": "maps/map_040.jpg",
+  "pk": [
+   2,
+   6739744,
+   611713
+  ]
+ },
+ {
+  "id": 41,
+  "plc": "1401",
+  "title": "Layout 1 · nhóm 4 (trang 10)",
+  "file": "maps/map_041.jpg",
+  "pk": [
+   2,
+   7351457,
+   698147
+  ]
+ },
+ {
+  "id": 42,
+  "plc": "1401",
+  "title": "Layout 2 · nhóm 4 (trang 14)",
+  "file": "maps/map_042.jpg",
+  "pk": [
+   2,
+   8049604,
+   523830
+  ]
+ },
+ {
+  "id": 43,
+  "plc": "1402",
+  "title": "Layout 1 · nhóm 5 (trang 11)",
+  "file": "maps/map_043.jpg",
+  "pk": [
+   2,
+   8573434,
+   694670
+  ]
+ },
+ {
+  "id": 44,
+  "plc": "1402",
+  "title": "Layout 2 · nhóm 5 (trang 15)",
+  "file": "maps/map_044.jpg",
+  "pk": [
+   2,
+   9268104,
+   637448
+  ]
+ },
+ {
+  "id": 45,
+  "plc": "1403",
+  "title": "Layout 1 · nhóm 1 (trang 33)",
+  "file": "maps/map_045.jpg",
+  "pk": [
+   2,
+   9905552,
+   754317
+  ]
+ },
+ {
+  "id": 46,
+  "plc": "1403",
+  "title": "Layout 2 · nhóm 1 (trang 37)",
+  "file": "maps/map_046.jpg",
+  "pk": [
+   2,
+   10659869,
+   668020
+  ]
+ },
+ {
+  "id": 47,
+  "plc": "1404",
+  "title": "Layout 1 · nhóm 3 (trang 7)",
+  "file": "maps/map_047.jpg",
+  "pk": [
+   2,
+   11327889,
+   571685
+  ]
+ },
+ {
+  "id": 48,
+  "plc": "1404",
+  "title": "Layout 2 · nhóm 3 (trang 11)",
+  "file": "maps/map_048.jpg",
+  "pk": [
+   2,
+   11899574,
+   750008
+  ]
+ },
+ {
+  "id": 49,
+  "plc": "1411",
+  "title": "Layout 1 · nhóm 6 (trang 26)",
+  "file": "maps/map_049.jpg",
+  "pk": [
+   2,
+   12649582,
+   1091939
+  ]
+ },
+ {
+  "id": 50,
+  "plc": "1411",
+  "title": "Layout 2 · nhóm 6 (trang 29)",
+  "file": "maps/map_050.jpg",
+  "pk": [
+   2,
+   13741521,
+   525625
+  ]
+ },
+ {
+  "id": 51,
+  "plc": "1412",
+  "title": "Layout 1 · nhóm 6 (trang 14)",
+  "file": "maps/map_051.jpg",
+  "pk": [
+   2,
+   14267146,
+   1007534
+  ]
+ },
+ {
+  "id": 52,
+  "plc": "1412",
+  "title": "Layout 2 · nhóm 6 (trang 18)",
+  "file": "maps/map_052.jpg",
+  "pk": [
+   2,
+   15274680,
+   878891
+  ]
+ },
+ {
+  "id": 53,
+  "plc": "1412",
+  "title": "Layout 3 · nhóm 6 (trang 22)",
+  "file": "maps/map_053.jpg",
+  "pk": [
+   2,
+   16153571,
+   817022
+  ]
+ },
+ {
+  "id": 54,
+  "plc": "1413",
+  "title": "Layout 1 · nhóm 6 (trang 34)",
+  "file": "maps/map_054.jpg",
+  "pk": [
+   2,
+   16970593,
+   1077157
+  ]
+ },
+ {
+  "id": 55,
+  "plc": "1413",
+  "title": "Layout 2 · nhóm 6 (trang 37)",
+  "file": "maps/map_055.jpg",
+  "pk": [
+   2,
+   18047750,
+   687898
+  ]
+ },
+ {
+  "id": 56,
+  "plc": "1414",
+  "title": "Layout 1 · nhóm 7 (trang 11)",
+  "file": "maps/map_056.jpg",
+  "pk": [
+   2,
+   18735648,
+   600994
+  ]
+ },
+ {
+  "id": 57,
+  "plc": "1414",
+  "title": "Layout 2 · nhóm 7 (trang 15)",
+  "file": "maps/map_057.jpg",
+  "pk": [
+   2,
+   19336642,
+   680926
+  ]
+ },
+ {
+  "id": 58,
+  "plc": "1430",
+  "title": "Layout 1 · nhóm 3 (trang 15)",
+  "file": "maps/map_058.jpg",
+  "pk": [
+   2,
+   20017568,
+   779857
+  ]
+ },
+ {
+  "id": 59,
+  "plc": "1430",
+  "title": "Layout 2 · nhóm 3 (trang 19)",
+  "file": "maps/map_059.jpg",
+  "pk": [
+   2,
+   20797425,
+   583084
+  ]
+ },
+ {
+  "id": 60,
+  "plc": "1431",
+  "title": "Layout 1 · nhóm 5 (trang 19)",
+  "file": "maps/map_060.jpg",
+  "pk": [
+   2,
+   21380509,
+   791634
+  ]
+ },
+ {
+  "id": 61,
+  "plc": "1431",
+  "title": "Layout 2 · nhóm 5 (trang 23)",
+  "file": "maps/map_061.jpg",
+  "pk": [
+   2,
+   22172143,
+   580506
+  ]
+ },
+ {
+  "id": 62,
+  "plc": "1432",
+  "title": "Layout 1 · nhóm 3 (trang 23)",
+  "file": "maps/map_062.jpg",
+  "pk": [
+   2,
+   22752649,
+   734849
+  ]
+ },
+ {
+  "id": 63,
+  "plc": "1432",
+  "title": "Layout 2 · nhóm 3 (trang 27)",
+  "file": "maps/map_063.jpg",
+  "pk": [
+   3,
+   0,
+   713996
+  ]
+ },
+ {
+  "id": 64,
+  "plc": "1451",
+  "title": "Layout 1 · nhóm 4 (trang 18)",
+  "file": "maps/map_064.jpg",
+  "pk": [
+   3,
+   713996,
+   702572
+  ]
+ },
+ {
+  "id": 65,
+  "plc": "1451",
+  "title": "Layout 2 · nhóm 4 (trang 22)",
+  "file": "maps/map_065.jpg",
+  "pk": [
+   3,
+   1416568,
+   620706
+  ]
+ },
+ {
+  "id": 66,
+  "plc": "1451",
+  "title": "Layout 3 · nhóm 4 (trang 26)",
+  "file": "maps/map_066.jpg",
+  "pk": [
+   3,
+   2037274,
+   623193
+  ]
+ },
+ {
+  "id": 67,
+  "plc": "1452",
+  "title": "Layout 1 · nhóm 3 (trang 31)",
+  "file": "maps/map_067.jpg",
+  "pk": [
+   3,
+   2660467,
+   640351
+  ]
+ },
+ {
+  "id": 68,
+  "plc": "1452",
+  "title": "Layout 2 · nhóm 3 (trang 35)",
+  "file": "maps/map_068.jpg",
+  "pk": [
+   3,
+   3300818,
+   647504
+  ]
+ },
+ {
+  "id": 69,
+  "plc": "1452",
+  "title": "Layout 3 · nhóm 3 (trang 39)",
+  "file": "maps/map_069.jpg",
+  "pk": [
+   3,
+   3948322,
+   547763
+  ]
+ },
+ {
+  "id": 70,
+  "plc": "1454",
+  "title": "Layout 1 · nhóm 5 (trang 27)",
+  "file": "maps/map_070.jpg",
+  "pk": [
+   3,
+   4496085,
+   689208
+  ]
+ },
+ {
+  "id": 71,
+  "plc": "1454",
+  "title": "Layout 2 · nhóm 5 (trang 31)",
+  "file": "maps/map_071.jpg",
+  "pk": [
+   3,
+   5185293,
+   611784
+  ]
+ },
+ {
+  "id": 72,
+  "plc": "1454",
+  "title": "Layout 3 · nhóm 5 (trang 35)",
+  "file": "maps/map_072.jpg",
+  "pk": [
+   3,
+   5797077,
+   631706
+  ]
+ },
+ {
+  "id": 73,
+  "plc": "1455",
+  "title": "Layout 1 · nhóm 1 (trang 41)",
+  "file": "maps/map_073.jpg",
+  "pk": [
+   3,
+   6428783,
+   765898
+  ]
+ },
+ {
+  "id": 74,
+  "plc": "1455",
+  "title": "Layout 2 · nhóm 1 (trang 45)",
+  "file": "maps/map_074.jpg",
+  "pk": [
+   3,
+   7194681,
+   612862
+  ]
+ },
+ {
+  "id": 75,
+  "plc": "1456",
+  "title": "Layout 1 · nhóm 7 (trang 19)",
+  "file": "maps/map_075.jpg",
+  "pk": [
+   3,
+   7807543,
+   700405
+  ]
+ },
+ {
+  "id": 76,
+  "plc": "1456",
+  "title": "Layout 2 · nhóm 7 (trang 23)",
+  "file": "maps/map_076.jpg",
+  "pk": [
+   3,
+   8507948,
+   546236
+  ]
+ },
+ {
+  "id": 77,
+  "plc": "1457",
+  "title": "Layout 1 · nhóm 7 (trang 27)",
+  "file": "maps/map_077.jpg",
+  "pk": [
+   3,
+   9054184,
+   1172391
+  ]
+ },
+ {
+  "id": 78,
+  "plc": "1457",
+  "title": "Layout 2 · nhóm 7 (trang 31)",
+  "file": "maps/map_078.jpg",
+  "pk": [
+   3,
+   10226575,
+   1007595
+  ]
+ },
+ {
+  "id": 79,
+  "plc": "1457",
+  "title": "Layout 3 · nhóm 7 (trang 35)",
+  "file": "maps/map_079.jpg",
+  "pk": [
+   3,
+   11234170,
+   790850
+  ]
+ },
+ {
+  "id": 80,
+  "plc": "1458",
+  "title": "Layout 1 · nhóm 4 (trang 30)",
+  "file": "maps/map_080.jpg",
+  "pk": [
+   3,
+   12025020,
+   1160687
+  ]
+ },
+ {
+  "id": 81,
+  "plc": "1458",
+  "title": "Layout 2 · nhóm 4 (trang 34)",
+  "file": "maps/map_081.jpg",
+  "pk": [
+   3,
+   13185707,
+   1052286
+  ]
+ },
+ {
+  "id": 82,
+  "plc": "1458",
+  "title": "Layout 3 · nhóm 4 (trang 38)",
+  "file": "maps/map_082.jpg",
+  "pk": [
+   3,
+   14237993,
+   945990
+  ]
+ },
+ {
+  "id": 83,
+  "plc": "1459",
+  "title": "Layout 1 · nhóm 7 (trang 39)",
+  "file": "maps/map_083.jpg",
+  "pk": [
+   3,
+   15183983,
+   620964
+  ]
+ },
+ {
+  "id": 84,
+  "plc": "1459",
+  "title": "Layout 2 · nhóm 7 (trang 43)",
+  "file": "maps/map_084.jpg",
+  "pk": [
+   3,
+   15804947,
+   657260
+  ]
+ },
+ {
+  "id": 85,
+  "plc": "1459",
+  "title": "Layout 3 · nhóm 7 (trang 47)",
+  "file": "maps/map_085.jpg",
+  "pk": [
+   3,
+   16462207,
+   774962
+  ]
+ },
+ {
+  "id": 86,
+  "plc": "1801",
+  "title": "Layout 1 · nhóm 7 (trang 51)",
+  "file": "maps/map_086.jpg",
+  "pk": [
+   3,
+   17237169,
+   1567938
+  ]
+ },
+ {
+  "id": 87,
+  "plc": "1801",
+  "title": "Layout 2 · nhóm 7 (trang 54)",
+  "file": "maps/map_087.jpg",
+  "pk": [
+   3,
+   18805107,
+   1581426
+  ]
+ },
+ {
+  "id": 88,
+  "plc": "1801",
+  "title": "Layout 3 · nhóm 7 (trang 57)",
+  "file": "maps/map_088.jpg",
+  "pk": [
+   3,
+   20386533,
+   1302922
+  ]
+ },
+ {
+  "id": 89,
+  "plc": "1801",
+  "title": "Layout 4 · nhóm 7 (trang 60)",
+  "file": "maps/map_089.jpg",
+  "pk": [
+   3,
+   21689455,
+   1322438
+  ]
+ },
+ {
+  "id": 90,
+  "plc": "1802",
+  "title": "Layout 1 · nhóm 5 (trang 39)",
+  "file": "maps/map_090.jpg",
+  "pk": [
+   3,
+   23011893,
+   746377
+  ]
+ },
+ {
+  "id": 91,
+  "plc": "1802",
+  "title": "Layout 2 · nhóm 5 (trang 42)",
+  "file": "maps/map_091.jpg",
+  "pk": [
+   4,
+   0,
+   773389
+  ]
+ },
+ {
+  "id": 92,
+  "plc": "1802",
+  "title": "Layout 3 · nhóm 5 (trang 45)",
+  "file": "maps/map_092.jpg",
+  "pk": [
+   4,
+   773389,
+   796699
+  ]
+ },
+ {
+  "id": 93,
+  "plc": "1802",
+  "title": "Layout 4 · nhóm 5 (trang 48)",
+  "file": "maps/map_093.jpg",
+  "pk": [
+   4,
+   1570088,
+   757306
+  ]
+ },
+ {
+  "id": 94,
+  "plc": "1803",
+  "title": "Layout 1 · nhóm 3 (trang 43)",
+  "file": "maps/map_094.jpg",
+  "pk": [
+   4,
+   2327394,
+   785805
+  ]
+ },
+ {
+  "id": 95,
+  "plc": "1803",
+  "title": "Layout 4 · nhóm 3 (trang 46)",
+  "file": "maps/map_095.jpg",
+  "pk": [
+   4,
+   3113199,
+   1430430
+  ]
+ },
+ {
+  "id": 96,
+  "plc": "1804",
+  "title": "Layout 1 · nhóm 3 (trang 49)",
+  "file": "maps/map_096.jpg",
+  "pk": [
+   4,
+   4543629,
+   1092912
+  ]
+ },
+ {
+  "id": 97,
+  "plc": "1804",
+  "title": "Layout 2 · nhóm 3 (trang 52)",
+  "file": "maps/map_097.jpg",
+  "pk": [
+   4,
+   5636541,
+   1520399
+  ]
+ },
+ {
+  "id": 98,
+  "plc": "1804",
+  "title": "Layout 3 · nhóm 3 (trang 55)",
+  "file": "maps/map_098.jpg",
+  "pk": [
+   4,
+   7156940,
+   1382211
+  ]
+ },
+ {
+  "id": 99,
+  "plc": "1804",
+  "title": "Layout 4 · nhóm 3 (trang 58)",
+  "file": "maps/map_099.jpg",
+  "pk": [
+   4,
+   8539151,
+   1539089
+  ]
+ },
+ {
+  "id": 100,
+  "plc": "1804",
+  "title": "Layout 5 · nhóm 3 (trang 61)",
+  "file": "maps/map_100.jpg",
+  "pk": [
+   4,
+   10078240,
+   1041518
+  ]
+ },
+ {
+  "id": 101,
+  "plc": "1804",
+  "title": "Layout 6 · nhóm 3 (trang 65)",
+  "file": "maps/map_101.jpg",
+  "pk": [
+   4,
+   11119758,
+   1068823
+  ]
+ },
+ {
+  "id": 102,
+  "plc": "1805",
+  "title": "Layout 1 · nhóm 5 (trang 51)",
+  "file": "maps/map_102.jpg",
+  "pk": [
+   4,
+   12188581,
+   1535781
+  ]
+ },
+ {
+  "id": 103,
+  "plc": "1805",
+  "title": "Layout 2 · nhóm 5 (trang 54)",
+  "file": "maps/map_103.jpg",
+  "pk": [
+   4,
+   13724362,
+   1783972
+  ]
+ },
+ {
+  "id": 104,
+  "plc": "1805",
+  "title": "Layout 3 · nhóm 5 (trang 57)",
+  "file": "maps/map_104.jpg",
+  "pk": [
+   4,
+   15508334,
+   1658211
+  ]
+ },
+ {
+  "id": 105,
+  "plc": "1806",
+  "title": "Layout 1 · nhóm 8 (trang 43)",
+  "file": "maps/map_105.jpg",
+  "pk": [
+   4,
+   17166545,
+   1579388
+  ]
+ },
+ {
+  "id": 106,
+  "plc": "1806",
+  "title": "Layout 2 · nhóm 8 (trang 46)",
+  "file": "maps/map_106.jpg",
+  "pk": [
+   4,
+   18745933,
+   1509661
+  ]
+ },
+ {
+  "id": 107,
+  "plc": "1806",
+  "title": "Layout 3 · nhóm 8 (trang 49)",
+  "file": "maps/map_107.jpg",
+  "pk": [
+   4,
+   20255594,
+   1218381
+  ]
+ },
+ {
+  "id": 108,
+  "plc": "1806",
+  "title": "Layout 4 · nhóm 8 (trang 52)",
+  "file": "maps/map_108.jpg",
+  "pk": [
+   4,
+   21473975,
+   1202481
+  ]
+ },
+ {
+  "id": 109,
+  "plc": "1807",
+  "title": "Layout 1 · nhóm 8 (trang 55)",
+  "file": "maps/map_109.jpg",
+  "pk": [
+   4,
+   22676456,
+   654815
+  ]
+ },
+ {
+  "id": 110,
+  "plc": "1807",
+  "title": "Layout 2 · nhóm 8 (trang 58)",
+  "file": "maps/map_110.jpg",
+  "pk": [
+   5,
+   0,
+   717049
+  ]
+ },
+ {
+  "id": 111,
+  "plc": "1807",
+  "title": "Layout 3 · nhóm 8 (trang 61)",
+  "file": "maps/map_111.jpg",
+  "pk": [
+   5,
+   717049,
+   789622
+  ]
+ },
+ {
+  "id": 112,
+  "plc": "1807",
+  "title": "Layout 4 · nhóm 8 (trang 64)",
+  "file": "maps/map_112.jpg",
+  "pk": [
+   5,
+   1506671,
+   805917
+  ]
+ },
+ {
+  "id": 113,
+  "plc": "1808",
+  "title": "Layout 1 · nhóm 10 (trang 2)",
+  "file": "maps/map_113.jpg",
+  "pk": [
+   5,
+   2312588,
+   714070
+  ]
+ },
+ {
+  "id": 114,
+  "plc": "1808",
+  "title": "Layout 2 · nhóm 10 (trang 5)",
+  "file": "maps/map_114.jpg",
+  "pk": [
+   5,
+   3026658,
+   2009907
+  ]
+ },
+ {
+  "id": 115,
+  "plc": "1809",
+  "title": "Layout 1 · nhóm 10 (trang 8)",
+  "file": "maps/map_115.jpg",
+  "pk": [
+   5,
+   5036565,
+   1240620
+  ]
+ },
+ {
+  "id": 116,
+  "plc": "1809",
+  "title": "Layout 1 · nhóm 10 (trang 11)",
+  "file": "maps/map_116.jpg",
+  "pk": [
+   5,
+   6277185,
+   1036908
+  ]
+ },
+ {
+  "id": 117,
+  "plc": "1001",
+  "title": "Vùng PLC & vị trí tủ · ARA1001 (tr.8 SDS-0172C)",
+  "file": "maps/map_117.jpg",
+  "pk": [
+   5,
+   7314093,
+   602845
+  ]
+ },
+ {
+  "id": 118,
+  "plc": "1002",
+  "title": "Vùng PLC & vị trí tủ · ARA1002 (tr.9 SDS-0172C)",
+  "file": "maps/map_118.jpg",
+  "pk": [
+   5,
+   7916938,
+   773549
+  ]
+ },
+ {
+  "id": 119,
+  "plc": "1003",
+  "title": "Vùng PLC & vị trí tủ · ARA1003 (tr.10 SDS-0172C)",
+  "file": "maps/map_119.jpg",
+  "pk": [
+   5,
+   8690487,
+   679198
+  ]
+ },
+ {
+  "id": 120,
+  "plc": "1004",
+  "title": "Vùng PLC & vị trí tủ · ARA1004 (tr.11 SDS-0172C)",
+  "file": "maps/map_120.jpg",
+  "pk": [
+   5,
+   9369685,
+   754767
+  ]
+ },
+ {
+  "id": 121,
+  "plc": "1005",
+  "title": "Vùng PLC & vị trí tủ · ARA1005 (tr.12 SDS-0172C)",
+  "file": "maps/map_121.jpg",
+  "pk": [
+   5,
+   10124452,
+   721062
+  ]
+ },
+ {
+  "id": 122,
+  "plc": "1006",
+  "title": "Vùng PLC & vị trí tủ · ARA1006 (tr.13 SDS-0172C)",
+  "file": "maps/map_122.jpg",
+  "pk": [
+   5,
+   10845514,
+   722077
+  ]
+ },
+ {
+  "id": 123,
+  "plc": "1007",
+  "title": "Vùng PLC & vị trí tủ · ARA1007 (tr.14 SDS-0172C)",
+  "file": "maps/map_123.jpg",
+  "pk": [
+   5,
+   11567591,
+   757243
+  ]
+ },
+ {
+  "id": 124,
+  "plc": "1008",
+  "title": "Vùng PLC & vị trí tủ · ARA1008 (tr.15 SDS-0172C)",
+  "file": "maps/map_124.jpg",
+  "pk": [
+   5,
+   12324834,
+   695344
+  ]
+ },
+ {
+  "id": 125,
+  "plc": "1009",
+  "title": "Vùng PLC & vị trí tủ · ARA1009 (tr.16 SDS-0172C)",
+  "file": "maps/map_125.jpg",
+  "pk": [
+   5,
+   13020178,
+   800538
+  ]
+ },
+ {
+  "id": 126,
+  "plc": "1010",
+  "title": "Vùng PLC & vị trí tủ · ARA1010 (tr.17 SDS-0172C)",
+  "file": "maps/map_126.jpg",
+  "pk": [
+   5,
+   13820716,
+   636061
+  ]
+ },
+ {
+  "id": 127,
+  "plc": "1101",
+  "title": "Vùng PLC & vị trí tủ · CIA1101 (tr.8 SDS-0175C)",
+  "file": "maps/map_127.jpg",
+  "pk": [
+   5,
+   14456777,
+   797821
+  ]
+ },
+ {
+  "id": 128,
+  "plc": "1102",
+  "title": "Vùng PLC & vị trí tủ · CIA1102 (tr.9 SDS-0175C)",
+  "file": "maps/map_128.jpg",
+  "pk": [
+   5,
+   15254598,
+   782734
+  ]
+ },
+ {
+  "id": 129,
+  "plc": "1103",
+  "title": "Vùng PLC & vị trí tủ · CIA1103 (tr.10 SDS-0175C)",
+  "file": "maps/map_129.jpg",
+  "pk": [
+   5,
+   16037332,
+   758021
+  ]
+ },
+ {
+  "id": 130,
+  "plc": "1104",
+  "title": "Vùng PLC & vị trí tủ · CIA1104 (tr.11 SDS-0175C)",
+  "file": "maps/map_130.jpg",
+  "pk": [
+   5,
+   16795353,
+   752063
+  ]
+ },
+ {
+  "id": 131,
+  "plc": "1105",
+  "title": "Vùng PLC & vị trí tủ · CIA1105 (tr.12 SDS-0175C)",
+  "file": "maps/map_131.jpg",
+  "pk": [
+   5,
+   17547416,
+   757233
+  ]
+ },
+ {
+  "id": 132,
+  "plc": "1106",
+  "title": "Vùng PLC & vị trí tủ · CIA1106 (tr.13 SDS-0175C)",
+  "file": "maps/map_132.jpg",
+  "pk": [
+   5,
+   18304649,
+   754563
+  ]
+ },
+ {
+  "id": 133,
+  "plc": "1107",
+  "title": "Vùng PLC & vị trí tủ · CIA1107 (tr.14 SDS-0175C)",
+  "file": "maps/map_133.jpg",
+  "pk": [
+   5,
+   19059212,
+   779622
+  ]
+ },
+ {
+  "id": 134,
+  "plc": "1108",
+  "title": "Vùng PLC & vị trí tủ · CIA1108 (tr.15 SDS-0175C)",
+  "file": "maps/map_134.jpg",
+  "pk": [
+   5,
+   19838834,
+   772248
+  ]
+ },
+ {
+  "id": 135,
+  "plc": "1161",
+  "title": "Vùng PLC & vị trí tủ · CIA1161 (tr.16 SDS-0175C)",
+  "file": "maps/map_135.jpg",
+  "pk": [
+   5,
+   20611082,
+   704153
+  ]
+ },
+ {
+  "id": 136,
+  "plc": "1162",
+  "title": "Vùng PLC & vị trí tủ · CIA1162 (tr.17 SDS-0175C)",
+  "file": "maps/map_136.jpg",
+  "pk": [
+   5,
+   21315235,
+   696239
+  ]
+ },
+ {
+  "id": 137,
+  "plc": "1001",
+  "title": "Bố trí thiết bị hiện trường · ARA1001 (tr.18 SDS-0171C)",
+  "file": "maps/map_137.jpg",
+  "pk": [
+   5,
+   22011474,
+   601220
+  ]
+ },
+ {
+  "id": 138,
+  "plc": "1002",
+  "title": "Bố trí thiết bị hiện trường · ARA1002 (tr.19 SDS-0171C)",
+  "file": "maps/map_138.jpg",
+  "pk": [
+   5,
+   22612694,
+   701782
+  ]
+ },
+ {
+  "id": 139,
+  "plc": "1003",
+  "title": "Bố trí thiết bị hiện trường · ARA1003 (tr.20 SDS-0171C)",
+  "file": "maps/map_139.jpg",
+  "pk": [
+   5,
+   23314476,
+   606666
+  ]
+ },
+ {
+  "id": 140,
+  "plc": "1004",
+  "title": "Bố trí thiết bị hiện trường · ARA1004 (tr.21 SDS-0171C)",
+  "file": "maps/map_140.jpg",
+  "pk": [
+   6,
+   0,
+   683966
+  ]
+ },
+ {
+  "id": 141,
+  "plc": "1005",
+  "title": "Bố trí thiết bị hiện trường · ARA1005 (tr.22 SDS-0171C)",
+  "file": "maps/map_141.jpg",
+  "pk": [
+   6,
+   683966,
+   673343
+  ]
+ },
+ {
+  "id": 142,
+  "plc": "1006",
+  "title": "Bố trí thiết bị hiện trường · ARA1006 (tr.23 SDS-0171C)",
+  "file": "maps/map_142.jpg",
+  "pk": [
+   6,
+   1357309,
+   669647
+  ]
+ },
+ {
+  "id": 143,
+  "plc": "1007",
+  "title": "Bố trí thiết bị hiện trường · ARA1007 (tr.24 SDS-0171C)",
+  "file": "maps/map_143.jpg",
+  "pk": [
+   6,
+   2026956,
+   683026
+  ]
+ },
+ {
+  "id": 144,
+  "plc": "1008",
+  "title": "Bố trí thiết bị hiện trường · ARA1008 (tr.25 SDS-0171C)",
+  "file": "maps/map_144.jpg",
+  "pk": [
+   6,
+   2709982,
+   601053
+  ]
+ },
+ {
+  "id": 145,
+  "plc": "1009",
+  "title": "Bố trí thiết bị hiện trường · ARA1009 (tr.26 SDS-0171C)",
+  "file": "maps/map_145.jpg",
+  "pk": [
+   6,
+   3311035,
+   695775
+  ]
+ },
+ {
+  "id": 146,
+  "plc": "1010",
+  "title": "Bố trí thiết bị hiện trường · ARA1010 (tr.27 SDS-0171C)",
+  "file": "maps/map_146.jpg",
+  "pk": [
+   6,
+   4006810,
+   611100
+  ]
+ },
+ {
+  "id": 147,
+  "plc": "1101",
+  "title": "Bố trí thiết bị hiện trường · CIA1101 (tr.17 SDS-0170C)",
+  "file": "maps/map_147.jpg",
+  "pk": [
+   6,
+   4617910,
+   802222
+  ]
+ },
+ {
+  "id": 148,
+  "plc": "1102",
+  "title": "Bố trí thiết bị hiện trường · CIA1102 (tr.18 SDS-0170C)",
+  "file": "maps/map_148.jpg",
+  "pk": [
+   6,
+   5420132,
+   791155
+  ]
+ },
+ {
+  "id": 149,
+  "plc": "1103",
+  "title": "Bố trí thiết bị hiện trường · CIA1103 (tr.19 SDS-0170C)",
+  "file": "maps/map_149.jpg",
+  "pk": [
+   6,
+   6211287,
+   779742
+  ]
+ },
+ {
+  "id": 150,
+  "plc": "1104",
+  "title": "Bố trí thiết bị hiện trường · CIA1104 (tr.20 SDS-0170C)",
+  "file": "maps/map_150.jpg",
+  "pk": [
+   6,
+   6991029,
+   782393
+  ]
+ },
+ {
+  "id": 151,
+  "plc": "1105",
+  "title": "Bố trí thiết bị hiện trường · CIA1105 (tr.21 SDS-0170C)",
+  "file": "maps/map_151.jpg",
+  "pk": [
+   6,
+   7773422,
+   780462
+  ]
+ },
+ {
+  "id": 152,
+  "plc": "1106",
+  "title": "Bố trí thiết bị hiện trường · CIA1106 (tr.22 SDS-0170C)",
+  "file": "maps/map_152.jpg",
+  "pk": [
+   6,
+   8553884,
+   784506
+  ]
+ },
+ {
+  "id": 153,
+  "plc": "1107",
+  "title": "Bố trí thiết bị hiện trường · CIA1107 (tr.23 SDS-0170C)",
+  "file": "maps/map_153.jpg",
+  "pk": [
+   6,
+   9338390,
+   801597
+  ]
+ },
+ {
+  "id": 154,
+  "plc": "1108",
+  "title": "Bố trí thiết bị hiện trường · CIA1108 (tr.24 SDS-0170C)",
+  "file": "maps/map_154.jpg",
+  "pk": [
+   6,
+   10139987,
+   792244
+  ]
+ },
+ {
+  "id": 155,
+  "plc": "1161",
+  "title": "Bố trí thiết bị hiện trường · CIA1161 (tr.25 SDS-0170C)",
+  "file": "maps/map_155.jpg",
+  "pk": [
+   6,
+   10932231,
+   562377
+  ]
+ },
+ {
+  "id": 156,
+  "plc": "1162",
+  "title": "Bố trí thiết bị hiện trường · CIA1162 (tr.26 SDS-0170C)",
+  "file": "maps/map_156.jpg",
+  "pk": [
+   6,
+   11494608,
+   565617
+  ]
+ },
+ {
+  "id": 157,
+  "plc": "1001",
+  "title": "Trạm điều khiển & trạm hiển thị · ARA1001 (tr.8 SDS-0171C)",
+  "file": "maps/map_157.jpg",
+  "pk": [
+   6,
+   12060225,
+   667366
+  ]
+ },
+ {
+  "id": 158,
+  "plc": "1002",
+  "title": "Trạm điều khiển & trạm hiển thị · ARA1002 (tr.9 SDS-0171C)",
+  "file": "maps/map_158.jpg",
+  "pk": [
+   6,
+   12727591,
+   830912
+  ]
+ },
+ {
+  "id": 159,
+  "plc": "1003",
+  "title": "Trạm điều khiển & trạm hiển thị · ARA1003 (tr.10 SDS-0171C)",
+  "file": "maps/map_159.jpg",
+  "pk": [
+   6,
+   13558503,
+   743570
+  ]
+ },
+ {
+  "id": 160,
+  "plc": "1004",
+  "title": "Trạm điều khiển & trạm hiển thị · ARA1004 (tr.11 SDS-0171C)",
+  "file": "maps/map_160.jpg",
+  "pk": [
+   6,
+   14302073,
+   809718
+  ]
+ },
+ {
+  "id": 161,
+  "plc": "1005",
+  "title": "Trạm điều khiển & trạm hiển thị · ARA1005 (tr.12 SDS-0171C)",
+  "file": "maps/map_161.jpg",
+  "pk": [
+   6,
+   15111791,
+   778972
+  ]
+ },
+ {
+  "id": 162,
+  "plc": "1006",
+  "title": "Trạm điều khiển & trạm hiển thị · ARA1006 (tr.13 SDS-0171C)",
+  "file": "maps/map_162.jpg",
+  "pk": [
+   6,
+   15890763,
+   784727
+  ]
+ },
+ {
+  "id": 163,
+  "plc": "1007",
+  "title": "Trạm điều khiển & trạm hiển thị · ARA1007 (tr.14 SDS-0171C)",
+  "file": "maps/map_163.jpg",
+  "pk": [
+   6,
+   16675490,
+   792238
+  ]
+ },
+ {
+  "id": 164,
+  "plc": "1008",
+  "title": "Trạm điều khiển & trạm hiển thị · ARA1008 (tr.15 SDS-0171C)",
+  "file": "maps/map_164.jpg",
+  "pk": [
+   6,
+   17467728,
+   729909
+  ]
+ },
+ {
+  "id": 165,
+  "plc": "1009",
+  "title": "Trạm điều khiển & trạm hiển thị · ARA1009 (tr.16 SDS-0171C)",
+  "file": "maps/map_165.jpg",
+  "pk": [
+   6,
+   18197637,
+   817040
+  ]
+ },
+ {
+  "id": 166,
+  "plc": "1010",
+  "title": "Trạm điều khiển & trạm hiển thị · ARA1010 (tr.17 SDS-0171C)",
+  "file": "maps/map_166.jpg",
+  "pk": [
+   6,
+   19014677,
+   663865
+  ]
+ },
+ {
+  "id": 167,
+  "plc": "1102",
+  "title": "Trạm điều khiển & trạm hiển thị · CIA1102 (tr.8 SDS-0170C)",
+  "file": "maps/map_167.jpg",
+  "pk": [
+   6,
+   19678542,
+   819738
+  ]
+ },
+ {
+  "id": 168,
+  "plc": "1103",
+  "title": "Trạm điều khiển & trạm hiển thị · CIA1103 (tr.9 SDS-0170C)",
+  "file": "maps/map_168.jpg",
+  "pk": [
+   6,
+   20498280,
+   800545
+  ]
+ },
+ {
+  "id": 169,
+  "plc": "1104",
+  "title": "Trạm điều khiển & trạm hiển thị · CIA1104 (tr.10 SDS-0170C)",
+  "file": "maps/map_169.jpg",
+  "pk": [
+   6,
+   21298825,
+   796756
+  ]
+ },
+ {
+  "id": 170,
+  "plc": "1105",
+  "title": "Trạm điều khiển & trạm hiển thị · CIA1105 (tr.11 SDS-0170C)",
+  "file": "maps/map_170.jpg",
+  "pk": [
+   6,
+   22095581,
+   799272
+  ]
+ },
+ {
+  "id": 171,
+  "plc": "1106",
+  "title": "Trạm điều khiển & trạm hiển thị · CIA1106 (tr.12 SDS-0170C)",
+  "file": "maps/map_171.jpg",
+  "pk": [
+   6,
+   22894853,
+   790905
+  ]
+ },
+ {
+  "id": 172,
+  "plc": "1107",
+  "title": "Trạm điều khiển & trạm hiển thị · CIA1107 (tr.13 SDS-0170C)",
+  "file": "maps/map_172.jpg",
+  "pk": [
+   7,
+   0,
+   817706
+  ]
+ },
+ {
+  "id": 173,
+  "plc": "1108",
+  "title": "Trạm điều khiển & trạm hiển thị · CIA1108 (tr.14 SDS-0170C)",
+  "file": "maps/map_173.jpg",
+  "pk": [
+   7,
+   817706,
+   817121
+  ]
+ },
+ {
+  "id": 174,
+  "plc": "1161",
+  "title": "Trạm điều khiển & trạm hiển thị · CIA1161 (tr.15 SDS-0170C)",
+  "file": "maps/map_174.jpg",
+  "pk": [
+   7,
+   1634827,
+   732703
+  ]
+ },
+ {
+  "id": 175,
+  "plc": "1162",
+  "title": "Trạm điều khiển & trạm hiển thị · CIA1162 (tr.16 SDS-0170C)",
+  "file": "maps/map_175.jpg",
+  "pk": [
+   7,
+   2367530,
+   717996
+  ]
+ },
+ {
+  "id": 176,
+  "plc": "1001",
+  "title": "Phân vùng cấp nguồn · ARA1001 (tr.18 SDS-0172C)",
+  "file": "maps/map_176.jpg",
+  "pk": [
+   7,
+   3085526,
+   632833
+  ]
+ },
+ {
+  "id": 177,
+  "plc": "1002",
+  "title": "Phân vùng cấp nguồn · ARA1002 (tr.19 SDS-0172C)",
+  "file": "maps/map_177.jpg",
+  "pk": [
+   7,
+   3718359,
+   908089
+  ]
+ },
+ {
+  "id": 178,
+  "plc": "1003",
+  "title": "Phân vùng cấp nguồn · ARA1003 (tr.20 SDS-0172C)",
+  "file": "maps/map_178.jpg",
+  "pk": [
+   7,
+   4626448,
+   759607
+  ]
+ },
+ {
+  "id": 179,
+  "plc": "1004",
+  "title": "Phân vùng cấp nguồn · ARA1004 (tr.21 SDS-0172C)",
+  "file": "maps/map_179.jpg",
+  "pk": [
+   7,
+   5386055,
+   855196
+  ]
+ },
+ {
+  "id": 180,
+  "plc": "1005",
+  "title": "Phân vùng cấp nguồn · ARA1005 (tr.22 SDS-0172C)",
+  "file": "maps/map_180.jpg",
+  "pk": [
+   7,
+   6241251,
+   828194
+  ]
+ },
+ {
+  "id": 181,
+  "plc": "1006",
+  "title": "Phân vùng cấp nguồn · ARA1006 (tr.23 SDS-0172C)",
+  "file": "maps/map_181.jpg",
+  "pk": [
+   7,
+   7069445,
+   817923
+  ]
+ },
+ {
+  "id": 182,
+  "plc": "1007",
+  "title": "Phân vùng cấp nguồn · ARA1007 (tr.24 SDS-0172C)",
+  "file": "maps/map_182.jpg",
+  "pk": [
+   7,
+   7887368,
+   846915
+  ]
+ },
+ {
+  "id": 183,
+  "plc": "1008",
+  "title": "Phân vùng cấp nguồn · ARA1008 (tr.25 SDS-0172C)",
+  "file": "maps/map_183.jpg",
+  "pk": [
+   7,
+   8734283,
+   751989
+  ]
+ },
+ {
+  "id": 184,
+  "plc": "1009",
+  "title": "Phân vùng cấp nguồn · ARA1009 (tr.26 SDS-0172C)",
+  "file": "maps/map_184.jpg",
+  "pk": [
+   7,
+   9486272,
+   879252
+  ]
+ },
+ {
+  "id": 185,
+  "plc": "1010",
+  "title": "Phân vùng cấp nguồn · ARA1010 (tr.27 SDS-0172C)",
+  "file": "maps/map_185.jpg",
+  "pk": [
+   7,
+   10365524,
+   626246
+  ]
+ },
+ {
+  "id": 186,
+  "plc": "1101",
+  "title": "Phân vùng cấp nguồn · CIA1101 (tr.18 SDS-0175C)",
+  "file": "maps/map_186.jpg",
+  "pk": [
+   7,
+   10991770,
+   791984
+  ]
+ },
+ {
+  "id": 187,
+  "plc": "1102",
+  "title": "Phân vùng cấp nguồn · CIA1102 (tr.19 SDS-0175C)",
+  "file": "maps/map_187.jpg",
+  "pk": [
+   7,
+   11783754,
+   824193
+  ]
+ },
+ {
+  "id": 188,
+  "plc": "1103",
+  "title": "Phân vùng cấp nguồn · CIA1103 (tr.20 SDS-0175C)",
+  "file": "maps/map_188.jpg",
+  "pk": [
+   7,
+   12607947,
+   792197
+  ]
+ },
+ {
+  "id": 189,
+  "plc": "1104",
+  "title": "Phân vùng cấp nguồn · CIA1104 (tr.21 SDS-0175C)",
+  "file": "maps/map_189.jpg",
+  "pk": [
+   7,
+   13400144,
+   781921
+  ]
+ },
+ {
+  "id": 190,
+  "plc": "1105",
+  "title": "Phân vùng cấp nguồn · CIA1105 (tr.22 SDS-0175C)",
+  "file": "maps/map_190.jpg",
+  "pk": [
+   7,
+   14182065,
+   783343
+  ]
+ },
+ {
+  "id": 191,
+  "plc": "1106",
+  "title": "Phân vùng cấp nguồn · CIA1106 (tr.23 SDS-0175C)",
+  "file": "maps/map_191.jpg",
+  "pk": [
+   7,
+   14965408,
+   782581
+  ]
+ },
+ {
+  "id": 192,
+  "plc": "1107",
+  "title": "Phân vùng cấp nguồn · CIA1107 (tr.24 SDS-0175C)",
+  "file": "maps/map_192.jpg",
+  "pk": [
+   7,
+   15747989,
+   821205
+  ]
+ },
+ {
+  "id": 193,
+  "plc": "1108",
+  "title": "Phân vùng cấp nguồn · CIA1108 (tr.25 SDS-0175C)",
+  "file": "maps/map_193.jpg",
+  "pk": [
+   7,
+   16569194,
+   816476
+  ]
+ },
+ {
+  "id": 194,
+  "plc": "1161",
+  "title": "Phân vùng cấp nguồn · CIA1161 (tr.26 SDS-0175C)",
+  "file": "maps/map_194.jpg",
+  "pk": [
+   7,
+   17385670,
+   701816
+  ]
+ },
+ {
+  "id": 195,
+  "plc": "1162",
+  "title": "Phân vùng cấp nguồn · CIA1162 (tr.27 SDS-0175C)",
+  "file": "maps/map_195.jpg",
+  "pk": [
+   7,
+   18087486,
+   702328
+  ]
+ },
+ {
+  "id": 196,
+  "plc": "LIB:EM",
+  "title": "Danh mục bản vẽ tủ EM",
+  "file": "maps/map_196.jpg",
+  "pk": [
+   7,
+   18789814,
+   676452
+  ]
+ },
+ {
+  "id": 197,
+  "plc": "LIB:EM",
+  "title": "Tầng trệt GF · Phía Tây · 14001",
+  "file": "maps/map_197.jpg",
+  "pk": [
+   7,
+   19466266,
+   1572914
+  ]
+ },
+ {
+  "id": 198,
+  "plc": "LIB:EM",
+  "title": "Tầng trệt GF · Trung tâm · 14002",
+  "file": "maps/map_198.jpg",
+  "pk": [
+   7,
+   21039180,
+   2039396
+  ]
+ },
+ {
+  "id": 199,
+  "plc": "LIB:EM",
+  "title": "Tầng trệt GF · Phía Đông · 14003",
+  "file": "maps/map_199.jpg",
+  "pk": [
+   8,
+   0,
+   1182386
+  ]
+ },
+ {
+  "id": 200,
+  "plc": "LIB:EM",
+  "title": "Tầng 1 · Trung tâm · 14005",
+  "file": "maps/map_200.jpg",
+  "pk": [
+   8,
+   1182386,
+   903630
+  ]
+ },
+ {
+  "id": 201,
+  "plc": "LIB:EM",
+  "title": "Tầng 2 · Phía Tây · 14007",
+  "file": "maps/map_201.jpg",
+  "pk": [
+   8,
+   2086016,
+   1300502
+  ]
+ },
+ {
+  "id": 202,
+  "plc": "LIB:EM",
+  "title": "Tầng 2 · Phía Đông · 14009",
+  "file": "maps/map_202.jpg",
+  "pk": [
+   8,
+   3386518,
+   1897275
+  ]
+ },
+ {
+  "id": 203,
+  "plc": "LIB:PDP01",
+  "title": "Mặt bằng bố trí BHS-PDP-01 (RFA-0317B tr.7)",
+  "file": "maps/map_203.jpg",
+  "pk": [
+   8,
+   5283793,
+   606459
+  ]
+ },
+ {
+  "id": 204,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 1/23 · 50101",
+  "file": "maps/map_204.jpg",
+  "pk": [
+   8,
+   5890252,
+   216058
+  ]
+ },
+ {
+  "id": 205,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 2/23 · 50102",
+  "file": "maps/map_205.jpg",
+  "pk": [
+   8,
+   6106310,
+   407670
+  ]
+ },
+ {
+  "id": 206,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 3/23 · 50103",
+  "file": "maps/map_206.jpg",
+  "pk": [
+   8,
+   6513980,
+   231820
+  ]
+ },
+ {
+  "id": 207,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 4/23 · 50104",
+  "file": "maps/map_207.jpg",
+  "pk": [
+   8,
+   6745800,
+   225227
+  ]
+ },
+ {
+  "id": 208,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 5/23 · 50105",
+  "file": "maps/map_208.jpg",
+  "pk": [
+   8,
+   6971027,
+   226419
+  ]
+ },
+ {
+  "id": 209,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 6/23 · 50106",
+  "file": "maps/map_209.jpg",
+  "pk": [
+   8,
+   7197446,
+   247713
+  ]
+ },
+ {
+  "id": 210,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 7/23 · 50107",
+  "file": "maps/map_210.jpg",
+  "pk": [
+   8,
+   7445159,
+   284861
+  ]
+ },
+ {
+  "id": 211,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 8/23 · 50108",
+  "file": "maps/map_211.jpg",
+  "pk": [
+   8,
+   7730020,
+   337201
+  ]
+ },
+ {
+  "id": 212,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 9/23 · 50109",
+  "file": "maps/map_212.jpg",
+  "pk": [
+   8,
+   8067221,
+   295281
+  ]
+ },
+ {
+  "id": 213,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 10/23 · 50110",
+  "file": "maps/map_213.jpg",
+  "pk": [
+   8,
+   8362502,
+   245530
+  ]
+ },
+ {
+  "id": 214,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 11/23 · 50111",
+  "file": "maps/map_214.jpg",
+  "pk": [
+   8,
+   8608032,
+   352897
+  ]
+ },
+ {
+  "id": 215,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 12/23 · 50112",
+  "file": "maps/map_215.jpg",
+  "pk": [
+   8,
+   8960929,
+   235413
+  ]
+ },
+ {
+  "id": 216,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 13/23 · 50113",
+  "file": "maps/map_216.jpg",
+  "pk": [
+   8,
+   9196342,
+   233842
+  ]
+ },
+ {
+  "id": 217,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 14/23 · 50114",
+  "file": "maps/map_217.jpg",
+  "pk": [
+   8,
+   9430184,
+   241485
+  ]
+ },
+ {
+  "id": 218,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 15/23 · 50115",
+  "file": "maps/map_218.jpg",
+  "pk": [
+   8,
+   9671669,
+   235348
+  ]
+ },
+ {
+  "id": 219,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 16/23 · 50116",
+  "file": "maps/map_219.jpg",
+  "pk": [
+   8,
+   9907017,
+   274822
+  ]
+ },
+ {
+  "id": 220,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 17/23 · 50117",
+  "file": "maps/map_220.jpg",
+  "pk": [
+   8,
+   10181839,
+   245321
+  ]
+ },
+ {
+  "id": 221,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 18/23 · 50118",
+  "file": "maps/map_221.jpg",
+  "pk": [
+   8,
+   10427160,
+   254436
+  ]
+ },
+ {
+  "id": 222,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 19/23 · 50119",
+  "file": "maps/map_222.jpg",
+  "pk": [
+   8,
+   10681596,
+   187421
+  ]
+ },
+ {
+  "id": 223,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 20/23 · 50120",
+  "file": "maps/map_223.jpg",
+  "pk": [
+   8,
+   10869017,
+   241864
+  ]
+ },
+ {
+  "id": 224,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 21/23 · 50121",
+  "file": "maps/map_224.jpg",
+  "pk": [
+   8,
+   11110881,
+   211161
+  ]
+ },
+ {
+  "id": 225,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 22/23 · 50122",
+  "file": "maps/map_225.jpg",
+  "pk": [
+   8,
+   11322042,
+   220234
+  ]
+ },
+ {
+  "id": 226,
+  "plc": "LIB:PDP01",
+  "title": "Tờ 23/23 · 50123",
+  "file": "maps/map_226.jpg",
+  "pk": [
+   8,
+   11542276,
+   280038
+  ]
+ },
+ {
+  "id": 227,
+  "plc": "LIB:PDP02",
+  "title": "Mặt bằng bố trí BHS-PDP-02 (RFA-0317B tr.7)",
+  "file": "maps/map_227.jpg",
+  "pk": [
+   8,
+   11822314,
+   606459
+  ]
+ },
+ {
+  "id": 228,
+  "plc": "LIB:PDP02",
+  "title": "Tờ 1/17 · 50201",
+  "file": "maps/map_228.jpg",
+  "pk": [
+   8,
+   12428773,
+   208057
+  ]
+ },
+ {
+  "id": 229,
+  "plc": "LIB:PDP02",
+  "title": "Tờ 2/17 · 50202",
+  "file": "maps/map_229.jpg",
+  "pk": [
+   8,
+   12636830,
+   385629
+  ]
+ },
+ {
+  "id": 230,
+  "plc": "LIB:PDP02",
+  "title": "Tờ 3/17 · 50203",
+  "file": "maps/map_230.jpg",
+  "pk": [
+   8,
+   13022459,
+   232793
+  ]
+ },
+ {
+  "id": 231,
+  "plc": "LIB:PDP02",
+  "title": "Tờ 4/17 · 50204",
+  "file": "maps/map_231.jpg",
+  "pk": [
+   8,
+   13255252,
+   221125
+  ]
+ },
+ {
+  "id": 232,
+  "plc": "LIB:PDP02",
+  "title": "Tờ 5/17 · 50205",
+  "file": "maps/map_232.jpg",
+  "pk": [
+   8,
+   13476377,
+   225118
+  ]
+ },
+ {
+  "id": 233,
+  "plc": "LIB:PDP02",
+  "title": "Tờ 6/17 · 50206",
+  "file": "maps/map_233.jpg",
+  "pk": [
+   8,
+   13701495,
+   246830
+  ]
+ },
+ {
+  "id": 234,
+  "plc": "LIB:PDP02",
+  "title": "Tờ 7/17 · 50207",
+  "file": "maps/map_234.jpg",
+  "pk": [
+   8,
+   13948325,
+   277332
+  ]
+ },
+ {
+  "id": 235,
+  "plc": "LIB:PDP02",
+  "title": "Tờ 8/17 · 50208",
+  "file": "maps/map_235.jpg",
+  "pk": [
+   8,
+   14225657,
+   332290
+  ]
+ },
+ {
+  "id": 236,
+  "plc": "LIB:PDP02",
+  "title": "Tờ 9/17 · 50209",
+  "file": "maps/map_236.jpg",
+  "pk": [
+   8,
+   14557947,
+   288330
+  ]
+ },
+ {
+  "id": 237,
+  "plc": "LIB:PDP02",
+  "title": "Tờ 10/17 · 50210",
+  "file": "maps/map_237.jpg",
+  "pk": [
+   8,
+   14846277,
+   241065
+  ]
+ },
+ {
+  "id": 238,
+  "plc": "LIB:PDP02",
+  "title": "Tờ 11/17 · 50211",
+  "file": "maps/map_238.jpg",
+  "pk": [
+   8,
+   15087342,
+   348090
+  ]
+ },
+ {
+  "id": 239,
+  "plc": "LIB:PDP02",
+  "title": "Tờ 12/17 · 50212",
+  "file": "maps/map_239.jpg",
+  "pk": [
+   8,
+   15435432,
+   234520
+  ]
+ },
+ {
+  "id": 240,
+  "plc": "LIB:PDP02",
+  "title": "Tờ 13/17 · 50213",
+  "file": "maps/map_240.jpg",
+  "pk": [
+   8,
+   15669952,
+   265774
+  ]
+ },
+ {
+  "id": 241,
+  "plc": "LIB:PDP02",
+  "title": "Tờ 14/17 · 50214",
+  "file": "maps/map_241.jpg",
+  "pk": [
+   8,
+   15935726,
+   239550
+  ]
+ },
+ {
+  "id": 242,
+  "plc": "LIB:PDP02",
+  "title": "Tờ 15/17 · 50215",
+  "file": "maps/map_242.jpg",
+  "pk": [
+   8,
+   16175276,
+   238939
+  ]
+ },
+ {
+  "id": 243,
+  "plc": "LIB:PDP02",
+  "title": "Tờ 16/17 · 50216",
+  "file": "maps/map_243.jpg",
+  "pk": [
+   8,
+   16414215,
+   210271
+  ]
+ },
+ {
+  "id": 244,
+  "plc": "LIB:PDP02",
+  "title": "Tờ 17/17 · 50217",
+  "file": "maps/map_244.jpg",
+  "pk": [
+   8,
+   16624486,
+   273019
+  ]
+ },
+ {
+  "id": 245,
+  "plc": "LIB:PDP03",
+  "title": "Mặt bằng bố trí BHS-PDP-03 (RFA-0317B tr.7)",
+  "file": "maps/map_245.jpg",
+  "pk": [
+   8,
+   16897505,
+   606459
+  ]
+ },
+ {
+  "id": 246,
+  "plc": "LIB:PDP03",
+  "title": "Tờ 1/17 · 50301",
+  "file": "maps/map_246.jpg",
+  "pk": [
+   8,
+   17503964,
+   215217
+  ]
+ },
+ {
+  "id": 247,
+  "plc": "LIB:PDP03",
+  "title": "Tờ 2/17 · 50302",
+  "file": "maps/map_247.jpg",
+  "pk": [
+   8,
+   17719181,
+   387205
+  ]
+ },
+ {
+  "id": 248,
+  "plc": "LIB:PDP03",
+  "title": "Tờ 3/17 · 50303",
+  "file": "maps/map_248.jpg",
+  "pk": [
+   8,
+   18106386,
+   223452
+  ]
+ },
+ {
+  "id": 249,
+  "plc": "LIB:PDP03",
+  "title": "Tờ 4/17 · 50304",
+  "file": "maps/map_249.jpg",
+  "pk": [
+   8,
+   18329838,
+   221155
+  ]
+ },
+ {
+  "id": 250,
+  "plc": "LIB:PDP03",
+  "title": "Tờ 5/17 · 50305",
+  "file": "maps/map_250.jpg",
+  "pk": [
+   8,
+   18550993,
+   225640
+  ]
+ },
+ {
+  "id": 251,
+  "plc": "LIB:PDP03",
+  "title": "Tờ 6/17 · 50306",
+  "file": "maps/map_251.jpg",
+  "pk": [
+   8,
+   18776633,
+   243910
+  ]
+ },
+ {
+  "id": 252,
+  "plc": "LIB:PDP03",
+  "title": "Tờ 7/17 · 50307",
+  "file": "maps/map_252.jpg",
+  "pk": [
+   8,
+   19020543,
+   272004
+  ]
+ },
+ {
+  "id": 253,
+  "plc": "LIB:PDP03",
+  "title": "Tờ 8/17 · 50308",
+  "file": "maps/map_253.jpg",
+  "pk": [
+   8,
+   19292547,
+   323928
+  ]
+ },
+ {
+  "id": 254,
+  "plc": "LIB:PDP03",
+  "title": "Tờ 9/17 · 50309",
+  "file": "maps/map_254.jpg",
+  "pk": [
+   8,
+   19616475,
+   286182
+  ]
+ },
+ {
+  "id": 255,
+  "plc": "LIB:PDP03",
+  "title": "Tờ 10/17 · 50310",
+  "file": "maps/map_255.jpg",
+  "pk": [
+   8,
+   19902657,
+   241223
+  ]
+ },
+ {
+  "id": 256,
+  "plc": "LIB:PDP03",
+  "title": "Tờ 11/17 · 50311",
+  "file": "maps/map_256.jpg",
+  "pk": [
+   8,
+   20143880,
+   345874
+  ]
+ },
+ {
+  "id": 257,
+  "plc": "LIB:PDP03",
+  "title": "Tờ 12/17 · 50312",
+  "file": "maps/map_257.jpg",
+  "pk": [
+   8,
+   20489754,
+   233663
+  ]
+ },
+ {
+  "id": 258,
+  "plc": "LIB:PDP03",
+  "title": "Tờ 13/17 · 50313",
+  "file": "maps/map_258.jpg",
+  "pk": [
+   8,
+   20723417,
+   264592
+  ]
+ },
+ {
+  "id": 259,
+  "plc": "LIB:PDP03",
+  "title": "Tờ 14/17 · 50314",
+  "file": "maps/map_259.jpg",
+  "pk": [
+   8,
+   20988009,
+   239672
+  ]
+ },
+ {
+  "id": 260,
+  "plc": "LIB:PDP03",
+  "title": "Tờ 15/17 · 50315",
+  "file": "maps/map_260.jpg",
+  "pk": [
+   8,
+   21227681,
+   228887
+  ]
+ },
+ {
+  "id": 261,
+  "plc": "LIB:PDP03",
+  "title": "Tờ 16/17 · 50316",
+  "file": "maps/map_261.jpg",
+  "pk": [
+   8,
+   21456568,
+   212189
+  ]
+ },
+ {
+  "id": 262,
+  "plc": "LIB:PDP03",
+  "title": "Tờ 17/17 · 50317",
+  "file": "maps/map_262.jpg",
+  "pk": [
+   8,
+   21668757,
+   264350
+  ]
+ },
+ {
+  "id": 263,
+  "plc": "LIB:PDP04",
+  "title": "Mặt bằng bố trí BHS-PDP-04 (RFA-0317B tr.7)",
+  "file": "maps/map_263.jpg",
+  "pk": [
+   8,
+   21933107,
+   606459
+  ]
+ },
+ {
+  "id": 264,
+  "plc": "LIB:PDP04",
+  "title": "Tờ 1/17 · 50401",
+  "file": "maps/map_264.jpg",
+  "pk": [
+   8,
+   22539566,
+   218742
+  ]
+ },
+ {
+  "id": 265,
+  "plc": "LIB:PDP04",
+  "title": "Tờ 2/17 · 50402",
+  "file": "maps/map_265.jpg",
+  "pk": [
+   8,
+   22758308,
+   380731
+  ]
+ },
+ {
+  "id": 266,
+  "plc": "LIB:PDP04",
+  "title": "Tờ 3/17 · 50403",
+  "file": "maps/map_266.jpg",
+  "pk": [
+   8,
+   23139039,
+   231007
+  ]
+ },
+ {
+  "id": 267,
+  "plc": "LIB:PDP04",
+  "title": "Tờ 4/17 · 50404",
+  "file": "maps/map_267.jpg",
+  "pk": [
+   8,
+   23370046,
+   221179
+  ]
+ },
+ {
+  "id": 268,
+  "plc": "LIB:PDP04",
+  "title": "Tờ 5/17 · 50405",
+  "file": "maps/map_268.jpg",
+  "pk": [
+   8,
+   23591225,
+   223488
+  ]
+ },
+ {
+  "id": 269,
+  "plc": "LIB:PDP04",
+  "title": "Tờ 6/17 · 50406",
+  "file": "maps/map_269.jpg",
+  "pk": [
+   9,
+   0,
+   243505
+  ]
+ },
+ {
+  "id": 270,
+  "plc": "LIB:PDP04",
+  "title": "Tờ 7/17 · 50407",
+  "file": "maps/map_270.jpg",
+  "pk": [
+   9,
+   243505,
+   267892
+  ]
+ },
+ {
+  "id": 271,
+  "plc": "LIB:PDP04",
+  "title": "Tờ 8/17 · 50408",
+  "file": "maps/map_271.jpg",
+  "pk": [
+   9,
+   511397,
+   331545
+  ]
+ },
+ {
+  "id": 272,
+  "plc": "LIB:PDP04",
+  "title": "Tờ 9/17 · 50409",
+  "file": "maps/map_272.jpg",
+  "pk": [
+   9,
+   842942,
+   289286
+  ]
+ },
+ {
+  "id": 273,
+  "plc": "LIB:PDP04",
+  "title": "Tờ 10/17 · 50410",
+  "file": "maps/map_273.jpg",
+  "pk": [
+   9,
+   1132228,
+   242784
+  ]
+ },
+ {
+  "id": 274,
+  "plc": "LIB:PDP04",
+  "title": "Tờ 11/17 · 50411",
+  "file": "maps/map_274.jpg",
+  "pk": [
+   9,
+   1375012,
+   347103
+  ]
+ },
+ {
+  "id": 275,
+  "plc": "LIB:PDP04",
+  "title": "Tờ 12/17 · 50412",
+  "file": "maps/map_275.jpg",
+  "pk": [
+   9,
+   1722115,
+   235352
+  ]
+ },
+ {
+  "id": 276,
+  "plc": "LIB:PDP04",
+  "title": "Tờ 13/17 · 50413",
+  "file": "maps/map_276.jpg",
+  "pk": [
+   9,
+   1957467,
+   263125
+  ]
+ },
+ {
+  "id": 277,
+  "plc": "LIB:PDP04",
+  "title": "Tờ 14/17 · 50414",
+  "file": "maps/map_277.jpg",
+  "pk": [
+   9,
+   2220592,
+   238161
+  ]
+ },
+ {
+  "id": 278,
+  "plc": "LIB:PDP04",
+  "title": "Tờ 15/17 · 50415",
+  "file": "maps/map_278.jpg",
+  "pk": [
+   9,
+   2458753,
+   234933
+  ]
+ },
+ {
+  "id": 279,
+  "plc": "LIB:PDP04",
+  "title": "Tờ 16/17 · 50416",
+  "file": "maps/map_279.jpg",
+  "pk": [
+   9,
+   2693686,
+   210289
+  ]
+ },
+ {
+  "id": 280,
+  "plc": "LIB:PDP04",
+  "title": "Tờ 17/17 · 50417",
+  "file": "maps/map_280.jpg",
+  "pk": [
+   9,
+   2903975,
+   291429
+  ]
+ },
+ {
+  "id": 281,
+  "plc": "LIB:PDP05",
+  "title": "Mặt bằng bố trí BHS-PDP-05 (RFA-0317B tr.7)",
+  "file": "maps/map_281.jpg",
+  "pk": [
+   9,
+   3195404,
+   606459
+  ]
+ },
+ {
+  "id": 282,
+  "plc": "LIB:PDP05",
+  "title": "Tờ 1/17 · 50501",
+  "file": "maps/map_282.jpg",
+  "pk": [
+   9,
+   3801863,
+   212767
+  ]
+ },
+ {
+  "id": 283,
+  "plc": "LIB:PDP05",
+  "title": "Tờ 2/17 · 50502",
+  "file": "maps/map_283.jpg",
+  "pk": [
+   9,
+   4014630,
+   377040
+  ]
+ },
+ {
+  "id": 284,
+  "plc": "LIB:PDP05",
+  "title": "Tờ 3/17 · 50503",
+  "file": "maps/map_284.jpg",
+  "pk": [
+   9,
+   4391670,
+   227105
+  ]
+ },
+ {
+  "id": 285,
+  "plc": "LIB:PDP05",
+  "title": "Tờ 4/17 · 50504",
+  "file": "maps/map_285.jpg",
+  "pk": [
+   9,
+   4618775,
+   221979
+  ]
+ },
+ {
+  "id": 286,
+  "plc": "LIB:PDP05",
+  "title": "Tờ 5/17 · 50505",
+  "file": "maps/map_286.jpg",
+  "pk": [
+   9,
+   4840754,
+   225156
+  ]
+ },
+ {
+  "id": 287,
+  "plc": "LIB:PDP05",
+  "title": "Tờ 6/17 · 50506",
+  "file": "maps/map_287.jpg",
+  "pk": [
+   9,
+   5065910,
+   246007
+  ]
+ },
+ {
+  "id": 288,
+  "plc": "LIB:PDP05",
+  "title": "Tờ 7/17 · 50507",
+  "file": "maps/map_288.jpg",
+  "pk": [
+   9,
+   5311917,
+   275232
+  ]
+ },
+ {
+  "id": 289,
+  "plc": "LIB:PDP05",
+  "title": "Tờ 8/17 · 50508",
+  "file": "maps/map_289.jpg",
+  "pk": [
+   9,
+   5587149,
+   330165
+  ]
+ },
+ {
+  "id": 290,
+  "plc": "LIB:PDP05",
+  "title": "Tờ 9/17 · 50509",
+  "file": "maps/map_290.jpg",
+  "pk": [
+   9,
+   5917314,
+   291763
+  ]
+ },
+ {
+  "id": 291,
+  "plc": "LIB:PDP05",
+  "title": "Tờ 10/17 · 50510",
+  "file": "maps/map_291.jpg",
+  "pk": [
+   9,
+   6209077,
+   241583
+  ]
+ },
+ {
+  "id": 292,
+  "plc": "LIB:PDP05",
+  "title": "Tờ 11/17 · 50511",
+  "file": "maps/map_292.jpg",
+  "pk": [
+   9,
+   6450660,
+   349344
+  ]
+ },
+ {
+  "id": 293,
+  "plc": "LIB:PDP05",
+  "title": "Tờ 12/17 · 50512",
+  "file": "maps/map_293.jpg",
+  "pk": [
+   9,
+   6800004,
+   235249
+  ]
+ },
+ {
+  "id": 294,
+  "plc": "LIB:PDP05",
+  "title": "Tờ 13/17 · 50513",
+  "file": "maps/map_294.jpg",
+  "pk": [
+   9,
+   7035253,
+   262916
+  ]
+ },
+ {
+  "id": 295,
+  "plc": "LIB:PDP05",
+  "title": "Tờ 14/17 · 50514",
+  "file": "maps/map_295.jpg",
+  "pk": [
+   9,
+   7298169,
+   241416
+  ]
+ },
+ {
+  "id": 296,
+  "plc": "LIB:PDP05",
+  "title": "Tờ 15/17 · 50515",
+  "file": "maps/map_296.jpg",
+  "pk": [
+   9,
+   7539585,
+   235910
+  ]
+ },
+ {
+  "id": 297,
+  "plc": "LIB:PDP05",
+  "title": "Tờ 16/17 · 50516",
+  "file": "maps/map_297.jpg",
+  "pk": [
+   9,
+   7775495,
+   213824
+  ]
+ },
+ {
+  "id": 298,
+  "plc": "LIB:PDP05",
+  "title": "Tờ 17/17 · 50517",
+  "file": "maps/map_298.jpg",
+  "pk": [
+   9,
+   7989319,
+   246001
+  ]
+ },
+ {
+  "id": 299,
+  "plc": "LIB:PDP06",
+  "title": "Mặt bằng bố trí BHS-PDP-06 (RFA-0317B tr.8)",
+  "file": "maps/map_299.jpg",
+  "pk": [
+   9,
+   8235320,
+   465187
+  ]
+ },
+ {
+  "id": 300,
+  "plc": "LIB:PDP06",
+  "title": "Tờ 1/17 · 50601",
+  "file": "maps/map_300.jpg",
+  "pk": [
+   9,
+   8700507,
+   210528
+  ]
+ },
+ {
+  "id": 301,
+  "plc": "LIB:PDP06",
+  "title": "Tờ 2/17 · 50602",
+  "file": "maps/map_301.jpg",
+  "pk": [
+   9,
+   8911035,
+   387301
+  ]
+ },
+ {
+  "id": 302,
+  "plc": "LIB:PDP06",
+  "title": "Tờ 3/17 · 50603",
+  "file": "maps/map_302.jpg",
+  "pk": [
+   9,
+   9298336,
+   231503
+  ]
+ },
+ {
+  "id": 303,
+  "plc": "LIB:PDP06",
+  "title": "Tờ 4/17 · 50604",
+  "file": "maps/map_303.jpg",
+  "pk": [
+   9,
+   9529839,
+   222443
+  ]
+ },
+ {
+  "id": 304,
+  "plc": "LIB:PDP06",
+  "title": "Tờ 5/17 · 50605",
+  "file": "maps/map_304.jpg",
+  "pk": [
+   9,
+   9752282,
+   226384
+  ]
+ },
+ {
+  "id": 305,
+  "plc": "LIB:PDP06",
+  "title": "Tờ 6/17 · 50606",
+  "file": "maps/map_305.jpg",
+  "pk": [
+   9,
+   9978666,
+   246917
+  ]
+ },
+ {
+  "id": 306,
+  "plc": "LIB:PDP06",
+  "title": "Tờ 7/17 · 50607",
+  "file": "maps/map_306.jpg",
+  "pk": [
+   9,
+   10225583,
+   276066
+  ]
+ },
+ {
+  "id": 307,
+  "plc": "LIB:PDP06",
+  "title": "Tờ 8/17 · 50608",
+  "file": "maps/map_307.jpg",
+  "pk": [
+   9,
+   10501649,
+   332869
+  ]
+ },
+ {
+  "id": 308,
+  "plc": "LIB:PDP06",
+  "title": "Tờ 9/17 · 50609",
+  "file": "maps/map_308.jpg",
+  "pk": [
+   9,
+   10834518,
+   289179
+  ]
+ },
+ {
+  "id": 309,
+  "plc": "LIB:PDP06",
+  "title": "Tờ 10/17 · 50610",
+  "file": "maps/map_309.jpg",
+  "pk": [
+   9,
+   11123697,
+   244087
+  ]
+ },
+ {
+  "id": 310,
+  "plc": "LIB:PDP06",
+  "title": "Tờ 11/17 · 50611",
+  "file": "maps/map_310.jpg",
+  "pk": [
+   9,
+   11367784,
+   349926
+  ]
+ },
+ {
+  "id": 311,
+  "plc": "LIB:PDP06",
+  "title": "Tờ 12/17 · 50612",
+  "file": "maps/map_311.jpg",
+  "pk": [
+   9,
+   11717710,
+   236708
+  ]
+ },
+ {
+  "id": 312,
+  "plc": "LIB:PDP06",
+  "title": "Tờ 13/17 · 50613",
+  "file": "maps/map_312.jpg",
+  "pk": [
+   9,
+   11954418,
+   263986
+  ]
+ },
+ {
+  "id": 313,
+  "plc": "LIB:PDP06",
+  "title": "Tờ 14/17 · 50614",
+  "file": "maps/map_313.jpg",
+  "pk": [
+   9,
+   12218404,
+   239732
+  ]
+ },
+ {
+  "id": 314,
+  "plc": "LIB:PDP06",
+  "title": "Tờ 15/17 · 50615",
+  "file": "maps/map_314.jpg",
+  "pk": [
+   9,
+   12458136,
+   237570
+  ]
+ },
+ {
+  "id": 315,
+  "plc": "LIB:PDP06",
+  "title": "Tờ 16/17 · 50616",
+  "file": "maps/map_315.jpg",
+  "pk": [
+   9,
+   12695706,
+   211121
+  ]
+ },
+ {
+  "id": 316,
+  "plc": "LIB:PDP06",
+  "title": "Tờ 17/17 · 50617",
+  "file": "maps/map_316.jpg",
+  "pk": [
+   9,
+   12906827,
+   281150
+  ]
+ },
+ {
+  "id": 317,
+  "plc": "LIB:PDP07",
+  "title": "Mặt bằng bố trí BHS-PDP-07 (RFA-0317B tr.8)",
+  "file": "maps/map_317.jpg",
+  "pk": [
+   9,
+   13187977,
+   465187
+  ]
+ },
+ {
+  "id": 318,
+  "plc": "LIB:PDP07",
+  "title": "Tờ 1/17 · 50701",
+  "file": "maps/map_318.jpg",
+  "pk": [
+   9,
+   13653164,
+   210145
+  ]
+ },
+ {
+  "id": 319,
+  "plc": "LIB:PDP07",
+  "title": "Tờ 2/17 · 50702",
+  "file": "maps/map_319.jpg",
+  "pk": [
+   9,
+   13863309,
+   377495
+  ]
+ },
+ {
+  "id": 320,
+  "plc": "LIB:PDP07",
+  "title": "Tờ 3/17 · 50703",
+  "file": "maps/map_320.jpg",
+  "pk": [
+   9,
+   14240804,
+   235363
+  ]
+ },
+ {
+  "id": 321,
+  "plc": "LIB:PDP07",
+  "title": "Tờ 4/17 · 50704",
+  "file": "maps/map_321.jpg",
+  "pk": [
+   9,
+   14476167,
+   223655
+  ]
+ },
+ {
+  "id": 322,
+  "plc": "LIB:PDP07",
+  "title": "Tờ 5/17 · 50705",
+  "file": "maps/map_322.jpg",
+  "pk": [
+   9,
+   14699822,
+   227271
+  ]
+ },
+ {
+  "id": 323,
+  "plc": "LIB:PDP07",
+  "title": "Tờ 6/17 · 50706",
+  "file": "maps/map_323.jpg",
+  "pk": [
+   9,
+   14927093,
+   247672
+  ]
+ },
+ {
+  "id": 324,
+  "plc": "LIB:PDP07",
+  "title": "Tờ 7/17 · 50707",
+  "file": "maps/map_324.jpg",
+  "pk": [
+   9,
+   15174765,
+   275658
+  ]
+ },
+ {
+  "id": 325,
+  "plc": "LIB:PDP07",
+  "title": "Tờ 8/17 · 50708",
+  "file": "maps/map_325.jpg",
+  "pk": [
+   9,
+   15450423,
+   329496
+  ]
+ },
+ {
+  "id": 326,
+  "plc": "LIB:PDP07",
+  "title": "Tờ 9/17 · 50709",
+  "file": "maps/map_326.jpg",
+  "pk": [
+   9,
+   15779919,
+   296453
+  ]
+ },
+ {
+  "id": 327,
+  "plc": "LIB:PDP07",
+  "title": "Tờ 10/17 · 50710",
+  "file": "maps/map_327.jpg",
+  "pk": [
+   9,
+   16076372,
+   243597
+  ]
+ },
+ {
+  "id": 328,
+  "plc": "LIB:PDP07",
+  "title": "Tờ 11/17 · 50711",
+  "file": "maps/map_328.jpg",
+  "pk": [
+   9,
+   16319969,
+   353004
+  ]
+ },
+ {
+  "id": 329,
+  "plc": "LIB:PDP07",
+  "title": "Tờ 12/17 · 50712",
+  "file": "maps/map_329.jpg",
+  "pk": [
+   9,
+   16672973,
+   234237
+  ]
+ },
+ {
+  "id": 330,
+  "plc": "LIB:PDP07",
+  "title": "Tờ 13/17 · 50713",
+  "file": "maps/map_330.jpg",
+  "pk": [
+   9,
+   16907210,
+   263370
+  ]
+ },
+ {
+  "id": 331,
+  "plc": "LIB:PDP07",
+  "title": "Tờ 14/17 · 50714",
+  "file": "maps/map_331.jpg",
+  "pk": [
+   9,
+   17170580,
+   240835
+  ]
+ },
+ {
+  "id": 332,
+  "plc": "LIB:PDP07",
+  "title": "Tờ 15/17 · 50715",
+  "file": "maps/map_332.jpg",
+  "pk": [
+   9,
+   17411415,
+   243357
+  ]
+ },
+ {
+  "id": 333,
+  "plc": "LIB:PDP07",
+  "title": "Tờ 16/17 · 50716",
+  "file": "maps/map_333.jpg",
+  "pk": [
+   9,
+   17654772,
+   213808
+  ]
+ },
+ {
+  "id": 334,
+  "plc": "LIB:PDP07",
+  "title": "Tờ 17/17 · 50717",
+  "file": "maps/map_334.jpg",
+  "pk": [
+   9,
+   17868580,
+   278614
+  ]
+ },
+ {
+  "id": 335,
+  "plc": "LIB:PDP08",
+  "title": "Mặt bằng bố trí BHS-PDP-08 (RFA-0317B tr.8)",
+  "file": "maps/map_335.jpg",
+  "pk": [
+   9,
+   18147194,
+   465187
+  ]
+ },
+ {
+  "id": 336,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 1/23 · 50801",
+  "file": "maps/map_336.jpg",
+  "pk": [
+   9,
+   18612381,
+   216967
+  ]
+ },
+ {
+  "id": 337,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 2/23 · 50802",
+  "file": "maps/map_337.jpg",
+  "pk": [
+   9,
+   18829348,
+   409505
+  ]
+ },
+ {
+  "id": 338,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 3/23 · 50803",
+  "file": "maps/map_338.jpg",
+  "pk": [
+   9,
+   19238853,
+   226795
+  ]
+ },
+ {
+  "id": 339,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 4/23 · 50804",
+  "file": "maps/map_339.jpg",
+  "pk": [
+   9,
+   19465648,
+   222397
+  ]
+ },
+ {
+  "id": 340,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 5/23 · 50805",
+  "file": "maps/map_340.jpg",
+  "pk": [
+   9,
+   19688045,
+   224902
+  ]
+ },
+ {
+  "id": 341,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 6/23 · 50806",
+  "file": "maps/map_341.jpg",
+  "pk": [
+   9,
+   19912947,
+   247034
+  ]
+ },
+ {
+  "id": 342,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 7/23 · 50807",
+  "file": "maps/map_342.jpg",
+  "pk": [
+   9,
+   20159981,
+   283894
+  ]
+ },
+ {
+  "id": 343,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 8/23 · 50808",
+  "file": "maps/map_343.jpg",
+  "pk": [
+   9,
+   20443875,
+   332748
+  ]
+ },
+ {
+  "id": 344,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 9/23 · 50809",
+  "file": "maps/map_344.jpg",
+  "pk": [
+   9,
+   20776623,
+   288341
+  ]
+ },
+ {
+  "id": 345,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 10/23 · 50810",
+  "file": "maps/map_345.jpg",
+  "pk": [
+   9,
+   21064964,
+   242708
+  ]
+ },
+ {
+  "id": 346,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 11/23 · 50811",
+  "file": "maps/map_346.jpg",
+  "pk": [
+   9,
+   21307672,
+   345745
+  ]
+ },
+ {
+  "id": 347,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 12/23 · 50812",
+  "file": "maps/map_347.jpg",
+  "pk": [
+   9,
+   21653417,
+   235321
+  ]
+ },
+ {
+  "id": 348,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 13/23 · 50813",
+  "file": "maps/map_348.jpg",
+  "pk": [
+   9,
+   21888738,
+   236508
+  ]
+ },
+ {
+  "id": 349,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 14/23 · 50814",
+  "file": "maps/map_349.jpg",
+  "pk": [
+   9,
+   22125246,
+   244284
+  ]
+ },
+ {
+  "id": 350,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 15/23 · 50815",
+  "file": "maps/map_350.jpg",
+  "pk": [
+   9,
+   22369530,
+   233450
+  ]
+ },
+ {
+  "id": 351,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 16/23 · 50816",
+  "file": "maps/map_351.jpg",
+  "pk": [
+   9,
+   22602980,
+   271744
+  ]
+ },
+ {
+  "id": 352,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 17/23 · 50817",
+  "file": "maps/map_352.jpg",
+  "pk": [
+   9,
+   22874724,
+   249051
+  ]
+ },
+ {
+  "id": 353,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 18/23 · 50818",
+  "file": "maps/map_353.jpg",
+  "pk": [
+   9,
+   23123775,
+   257165
+  ]
+ },
+ {
+  "id": 354,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 19/23 · 50819",
+  "file": "maps/map_354.jpg",
+  "pk": [
+   9,
+   23380940,
+   190585
+  ]
+ },
+ {
+  "id": 355,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 20/23 · 50820",
+  "file": "maps/map_355.jpg",
+  "pk": [
+   9,
+   23571525,
+   245170
+  ]
+ },
+ {
+  "id": 356,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 21/23 · 50821",
+  "file": "maps/map_356.jpg",
+  "pk": [
+   10,
+   0,
+   211754
+  ]
+ },
+ {
+  "id": 357,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 22/23 · 50822",
+  "file": "maps/map_357.jpg",
+  "pk": [
+   10,
+   211754,
+   221400
+  ]
+ },
+ {
+  "id": 358,
+  "plc": "LIB:PDP08",
+  "title": "Tờ 23/23 · 50823",
+  "file": "maps/map_358.jpg",
+  "pk": [
+   10,
+   433154,
+   266867
+  ]
+ },
+ {
+  "id": 359,
+  "plc": "LIB:PDP09",
+  "title": "Mặt bằng bố trí BHS-PDP-09 (RFA-0317B tr.8)",
+  "file": "maps/map_359.jpg",
+  "pk": [
+   10,
+   700021,
+   465187
+  ]
+ },
+ {
+  "id": 360,
+  "plc": "LIB:PDP09",
+  "title": "Tờ 1/17 · 50901",
+  "file": "maps/map_360.jpg",
+  "pk": [
+   10,
+   1165208,
+   216562
+  ]
+ },
+ {
+  "id": 361,
+  "plc": "LIB:PDP09",
+  "title": "Tờ 2/17 · 50902",
+  "file": "maps/map_361.jpg",
+  "pk": [
+   10,
+   1381770,
+   382898
+  ]
+ },
+ {
+  "id": 362,
+  "plc": "LIB:PDP09",
+  "title": "Tờ 3/17 · 50903",
+  "file": "maps/map_362.jpg",
+  "pk": [
+   10,
+   1764668,
+   227838
+  ]
+ },
+ {
+  "id": 363,
+  "plc": "LIB:PDP09",
+  "title": "Tờ 4/17 · 50904",
+  "file": "maps/map_363.jpg",
+  "pk": [
+   10,
+   1992506,
+   221228
+  ]
+ },
+ {
+  "id": 364,
+  "plc": "LIB:PDP09",
+  "title": "Tờ 5/17 · 50905",
+  "file": "maps/map_364.jpg",
+  "pk": [
+   10,
+   2213734,
+   223391
+  ]
+ },
+ {
+  "id": 365,
+  "plc": "LIB:PDP09",
+  "title": "Tờ 6/17 · 50906",
+  "file": "maps/map_365.jpg",
+  "pk": [
+   10,
+   2437125,
+   246773
+  ]
+ },
+ {
+  "id": 366,
+  "plc": "LIB:PDP09",
+  "title": "Tờ 7/17 · 50907",
+  "file": "maps/map_366.jpg",
+  "pk": [
+   10,
+   2683898,
+   279695
+  ]
+ },
+ {
+  "id": 367,
+  "plc": "LIB:PDP09",
+  "title": "Tờ 8/17 · 50908",
+  "file": "maps/map_367.jpg",
+  "pk": [
+   10,
+   2963593,
+   327527
+  ]
+ },
+ {
+  "id": 368,
+  "plc": "LIB:PDP09",
+  "title": "Tờ 9/17 · 50909",
+  "file": "maps/map_368.jpg",
+  "pk": [
+   10,
+   3291120,
+   290201
+  ]
+ },
+ {
+  "id": 369,
+  "plc": "LIB:PDP09",
+  "title": "Tờ 10/17 · 50910",
+  "file": "maps/map_369.jpg",
+  "pk": [
+   10,
+   3581321,
+   243024
+  ]
+ },
+ {
+  "id": 370,
+  "plc": "LIB:PDP09",
+  "title": "Tờ 11/17 · 50911",
+  "file": "maps/map_370.jpg",
+  "pk": [
+   10,
+   3824345,
+   347978
+  ]
+ },
+ {
+  "id": 371,
+  "plc": "LIB:PDP09",
+  "title": "Tờ 12/17 · 50912",
+  "file": "maps/map_371.jpg",
+  "pk": [
+   10,
+   4172323,
+   233694
+  ]
+ },
+ {
+  "id": 372,
+  "plc": "LIB:PDP09",
+  "title": "Tờ 13/17 · 50913",
+  "file": "maps/map_372.jpg",
+  "pk": [
+   10,
+   4406017,
+   266255
+  ]
+ },
+ {
+  "id": 373,
+  "plc": "LIB:PDP09",
+  "title": "Tờ 14/17 · 50914",
+  "file": "maps/map_373.jpg",
+  "pk": [
+   10,
+   4672272,
+   243167
+  ]
+ },
+ {
+  "id": 374,
+  "plc": "LIB:PDP09",
+  "title": "Tờ 15/17 · 50915",
+  "file": "maps/map_374.jpg",
+  "pk": [
+   10,
+   4915439,
+   226272
+  ]
+ },
+ {
+  "id": 375,
+  "plc": "LIB:PDP09",
+  "title": "Tờ 16/17 · 50916",
+  "file": "maps/map_375.jpg",
+  "pk": [
+   10,
+   5141711,
+   206271
+  ]
+ },
+ {
+  "id": 376,
+  "plc": "LIB:PDP09",
+  "title": "Tờ 17/17 · 50917",
+  "file": "maps/map_376.jpg",
+  "pk": [
+   10,
+   5347982,
+   291639
+  ]
+ },
+ {
+  "id": 377,
+  "plc": "LIB:PDP10",
+  "title": "Mặt bằng bố trí BHS-PDP-10 (RFA-0317B tr.8)",
+  "file": "maps/map_377.jpg",
+  "pk": [
+   10,
+   5639621,
+   465187
+  ]
+ },
+ {
+  "id": 378,
+  "plc": "LIB:PDP10",
+  "title": "Tờ 1/17 · 51001",
+  "file": "maps/map_378.jpg",
+  "pk": [
+   10,
+   6104808,
+   218310
+  ]
+ },
+ {
+  "id": 379,
+  "plc": "LIB:PDP10",
+  "title": "Tờ 2/17 · 51002",
+  "file": "maps/map_379.jpg",
+  "pk": [
+   10,
+   6323118,
+   377959
+  ]
+ },
+ {
+  "id": 380,
+  "plc": "LIB:PDP10",
+  "title": "Tờ 3/17 · 51003",
+  "file": "maps/map_380.jpg",
+  "pk": [
+   10,
+   6701077,
+   222683
+  ]
+ },
+ {
+  "id": 381,
+  "plc": "LIB:PDP10",
+  "title": "Tờ 4/17 · 51004",
+  "file": "maps/map_381.jpg",
+  "pk": [
+   10,
+   6923760,
+   219187
+  ]
+ },
+ {
+  "id": 382,
+  "plc": "LIB:PDP10",
+  "title": "Tờ 5/17 · 51005",
+  "file": "maps/map_382.jpg",
+  "pk": [
+   10,
+   7142947,
+   225078
+  ]
+ },
+ {
+  "id": 383,
+  "plc": "LIB:PDP10",
+  "title": "Tờ 6/17 · 51006",
+  "file": "maps/map_383.jpg",
+  "pk": [
+   10,
+   7368025,
+   244889
+  ]
+ },
+ {
+  "id": 384,
+  "plc": "LIB:PDP10",
+  "title": "Tờ 7/17 · 51007",
+  "file": "maps/map_384.jpg",
+  "pk": [
+   10,
+   7612914,
+   275153
+  ]
+ },
+ {
+  "id": 385,
+  "plc": "LIB:PDP10",
+  "title": "Tờ 8/17 · 51008",
+  "file": "maps/map_385.jpg",
+  "pk": [
+   10,
+   7888067,
+   326485
+  ]
+ },
+ {
+  "id": 386,
+  "plc": "LIB:PDP10",
+  "title": "Tờ 9/17 · 51009",
+  "file": "maps/map_386.jpg",
+  "pk": [
+   10,
+   8214552,
+   286084
+  ]
+ },
+ {
+  "id": 387,
+  "plc": "LIB:PDP10",
+  "title": "Tờ 10/17 · 51010",
+  "file": "maps/map_387.jpg",
+  "pk": [
+   10,
+   8500636,
+   241908
+  ]
+ },
+ {
+  "id": 388,
+  "plc": "LIB:PDP10",
+  "title": "Tờ 11/17 · 51011",
+  "file": "maps/map_388.jpg",
+  "pk": [
+   10,
+   8742544,
+   346048
+  ]
+ },
+ {
+  "id": 389,
+  "plc": "LIB:PDP10",
+  "title": "Tờ 12/17 · 51012",
+  "file": "maps/map_389.jpg",
+  "pk": [
+   10,
+   9088592,
+   233561
+  ]
+ },
+ {
+  "id": 390,
+  "plc": "LIB:PDP10",
+  "title": "Tờ 13/17 · 51013",
+  "file": "maps/map_390.jpg",
+  "pk": [
+   10,
+   9322153,
+   263298
+  ]
+ },
+ {
+  "id": 391,
+  "plc": "LIB:PDP10",
+  "title": "Tờ 14/17 · 51014",
+  "file": "maps/map_391.jpg",
+  "pk": [
+   10,
+   9585451,
+   242371
+  ]
+ },
+ {
+  "id": 392,
+  "plc": "LIB:PDP10",
+  "title": "Tờ 15/17 · 51015",
+  "file": "maps/map_392.jpg",
+  "pk": [
+   10,
+   9827822,
+   231020
+  ]
+ },
+ {
+  "id": 393,
+  "plc": "LIB:PDP10",
+  "title": "Tờ 16/17 · 51016",
+  "file": "maps/map_393.jpg",
+  "pk": [
+   10,
+   10058842,
+   210165
+  ]
+ },
+ {
+  "id": 394,
+  "plc": "LIB:PDP10",
+  "title": "Tờ 17/17 · 51017",
+  "file": "maps/map_394.jpg",
+  "pk": [
+   10,
+   10269007,
+   245161
+  ]
+ },
+ {
+  "id": 395,
+  "plc": "LIB:PDP00",
+  "title": "Ghi chú chung · tờ 1",
+  "file": "maps/map_395.jpg",
+  "pk": [
+   10,
+   10514168,
+   359563
+  ]
+ },
+ {
+  "id": 396,
+  "plc": "LIB:PDP00",
+  "title": "Ghi chú chung · tờ 2",
+  "file": "maps/map_396.jpg",
+  "pk": [
+   10,
+   10873731,
+   287828
+  ]
+ },
+ {
+  "id": 397,
+  "plc": "LIB:PDP00",
+  "title": "Ghi chú chung · tờ 3",
+  "file": "maps/map_397.jpg",
+  "pk": [
+   10,
+   11161559,
+   195172
+  ]
+ },
+ {
+  "id": 398,
+  "plc": "LIB:PDP00",
+  "title": "Ghi chú chung · tờ 4",
+  "file": "maps/map_398.jpg",
+  "pk": [
+   10,
+   11356731,
+   207885
+  ]
+ },
+ {
+  "id": 399,
+  "plc": "LIB:PDP00",
+  "title": "Ghi chú chung · tờ 5",
+  "file": "maps/map_399.jpg",
+  "pk": [
+   10,
+   11564616,
+   329369
+  ]
+ },
+ {
+  "id": 400,
+  "plc": "LIB:V-INFO",
+  "title": "Thông tin chung bộ bản vẽ tủ (bìa, lịch sử sửa, danh mục) · tờ 1/3",
+  "file": "maps/map_400.jpg",
+  "pk": [
+   10,
+   11893985,
+   170313
+  ]
+ },
+ {
+  "id": 401,
+  "plc": "LIB:V-INFO",
+  "title": "Thông tin chung bộ bản vẽ tủ (bìa, lịch sử sửa, danh mục) · tờ 2/3",
+  "file": "maps/map_401.jpg",
+  "pk": [
+   10,
+   12064298,
+   114016
+  ]
+ },
+ {
+  "id": 402,
+  "plc": "LIB:V-INFO",
+  "title": "Thông tin chung bộ bản vẽ tủ (bìa, lịch sử sửa, danh mục) · tờ 3/3",
+  "file": "maps/map_402.jpg",
+  "pk": [
+   10,
+   12178314,
+   109393
+  ]
+ },
+ {
+  "id": 403,
+  "plc": "LIB:V-CCC19",
+  "title": "CCC19 · tờ 1/7",
+  "file": "maps/map_403.jpg",
+  "pk": [
+   10,
+   12287707,
+   172853
+  ]
+ },
+ {
+  "id": 404,
+  "plc": "LIB:V-CCC19",
+  "title": "CCC19 · tờ 2/7",
+  "file": "maps/map_404.jpg",
+  "pk": [
+   10,
+   12460560,
+   183000
+  ]
+ },
+ {
+  "id": 405,
+  "plc": "LIB:V-CCC19",
+  "title": "CCC19 · tờ 3/7",
+  "file": "maps/map_405.jpg",
+  "pk": [
+   10,
+   12643560,
+   98084
+  ]
+ },
+ {
+  "id": 406,
+  "plc": "LIB:V-CCC19",
+  "title": "CCC19 · tờ 4/7",
+  "file": "maps/map_406.jpg",
+  "pk": [
+   10,
+   12741644,
+   158142
+  ]
+ },
+ {
+  "id": 407,
+  "plc": "LIB:V-CCC19",
+  "title": "CCC19 · tờ 5/7",
+  "file": "maps/map_407.jpg",
+  "pk": [
+   10,
+   12899786,
+   117750
+  ]
+ },
+ {
+  "id": 408,
+  "plc": "LIB:V-CCC19",
+  "title": "CCC19 · tờ 6/7",
+  "file": "maps/map_408.jpg",
+  "pk": [
+   10,
+   13017536,
+   221579
+  ]
+ },
+ {
+  "id": 409,
+  "plc": "LIB:V-CCC19",
+  "title": "CCC19 · tờ 7/7",
+  "file": "maps/map_409.jpg",
+  "pk": [
+   10,
+   13239115,
+   132534
+  ]
+ },
+ {
+  "id": 410,
+  "plc": "LIB:V-CCC22",
+  "title": "CCC22 · tờ 1/7",
+  "file": "maps/map_410.jpg",
+  "pk": [
+   10,
+   13371649,
+   163471
+  ]
+ },
+ {
+  "id": 411,
+  "plc": "LIB:V-CCC22",
+  "title": "CCC22 · tờ 2/7",
+  "file": "maps/map_411.jpg",
+  "pk": [
+   10,
+   13535120,
+   155356
+  ]
+ },
+ {
+  "id": 412,
+  "plc": "LIB:V-CCC22",
+  "title": "CCC22 · tờ 3/7",
+  "file": "maps/map_412.jpg",
+  "pk": [
+   10,
+   13690476,
+   91858
+  ]
+ },
+ {
+  "id": 413,
+  "plc": "LIB:V-CCC22",
+  "title": "CCC22 · tờ 4/7",
+  "file": "maps/map_413.jpg",
+  "pk": [
+   10,
+   13782334,
+   148794
+  ]
+ },
+ {
+  "id": 414,
+  "plc": "LIB:V-CCC22",
+  "title": "CCC22 · tờ 5/7",
+  "file": "maps/map_414.jpg",
+  "pk": [
+   10,
+   13931128,
+   106497
+  ]
+ },
+ {
+  "id": 415,
+  "plc": "LIB:V-CCC22",
+  "title": "CCC22 · tờ 6/7",
+  "file": "maps/map_415.jpg",
+  "pk": [
+   10,
+   14037625,
+   178583
+  ]
+ },
+ {
+  "id": 416,
+  "plc": "LIB:V-CCC22",
+  "title": "CCC22 · tờ 7/7",
+  "file": "maps/map_416.jpg",
+  "pk": [
+   10,
+   14216208,
+   125962
+  ]
+ },
+ {
+  "id": 417,
+  "plc": "LIB:V-CCC01",
+  "title": "CCC01 · tờ 1/7",
+  "file": "maps/map_417.jpg",
+  "pk": [
+   10,
+   14342170,
+   161908
+  ]
+ },
+ {
+  "id": 418,
+  "plc": "LIB:V-CCC01",
+  "title": "CCC01 · tờ 2/7",
+  "file": "maps/map_418.jpg",
+  "pk": [
+   10,
+   14504078,
+   163815
+  ]
+ },
+ {
+  "id": 419,
+  "plc": "LIB:V-CCC01",
+  "title": "CCC01 · tờ 3/7",
+  "file": "maps/map_419.jpg",
+  "pk": [
+   10,
+   14667893,
+   91202
+  ]
+ },
+ {
+  "id": 420,
+  "plc": "LIB:V-CCC01",
+  "title": "CCC01 · tờ 4/7",
+  "file": "maps/map_420.jpg",
+  "pk": [
+   10,
+   14759095,
+   149718
+  ]
+ },
+ {
+  "id": 421,
+  "plc": "LIB:V-CCC01",
+  "title": "CCC01 · tờ 5/7",
+  "file": "maps/map_421.jpg",
+  "pk": [
+   10,
+   14908813,
+   100064
+  ]
+ },
+ {
+  "id": 422,
+  "plc": "LIB:V-CCC01",
+  "title": "CCC01 · tờ 6/7",
+  "file": "maps/map_422.jpg",
+  "pk": [
+   10,
+   15008877,
+   107455
+  ]
+ },
+ {
+  "id": 423,
+  "plc": "LIB:V-CCC01",
+  "title": "CCC01 · tờ 7/7",
+  "file": "maps/map_423.jpg",
+  "pk": [
+   10,
+   15116332,
+   89940
+  ]
+ },
+ {
+  "id": 424,
+  "plc": "LIB:V-LCCCPU",
+  "title": "LCC Zone CPU1515 · tờ 1/5",
+  "file": "maps/map_424.jpg",
+  "pk": [
+   10,
+   15206272,
+   159832
+  ]
+ },
+ {
+  "id": 425,
+  "plc": "LIB:V-LCCCPU",
+  "title": "LCC Zone CPU1515 · tờ 2/5",
+  "file": "maps/map_425.jpg",
+  "pk": [
+   10,
+   15366104,
+   131088
+  ]
+ },
+ {
+  "id": 426,
+  "plc": "LIB:V-LCCCPU",
+  "title": "LCC Zone CPU1515 · tờ 3/5",
+  "file": "maps/map_426.jpg",
+  "pk": [
+   10,
+   15497192,
+   91932
+  ]
+ },
+ {
+  "id": 427,
+  "plc": "LIB:V-LCCCPU",
+  "title": "LCC Zone CPU1515 · tờ 4/5",
+  "file": "maps/map_427.jpg",
+  "pk": [
+   10,
+   15589124,
+   119652
+  ]
+ },
+ {
+  "id": 428,
+  "plc": "LIB:V-LCCCPU",
+  "title": "LCC Zone CPU1515 · tờ 5/5",
+  "file": "maps/map_428.jpg",
+  "pk": [
+   10,
+   15708776,
+   108765
+  ]
+ },
+ {
+  "id": 429,
+  "plc": "LIB:V-LCCGW",
+  "title": "LCC PROFINET/ASi Gateway · tờ 1/5",
+  "file": "maps/map_429.jpg",
+  "pk": [
+   10,
+   15817541,
+   162334
+  ]
+ },
+ {
+  "id": 430,
+  "plc": "LIB:V-LCCGW",
+  "title": "LCC PROFINET/ASi Gateway · tờ 2/5",
+  "file": "maps/map_430.jpg",
+  "pk": [
+   10,
+   15979875,
+   135277
+  ]
+ },
+ {
+  "id": 431,
+  "plc": "LIB:V-LCCGW",
+  "title": "LCC PROFINET/ASi Gateway · tờ 3/5",
+  "file": "maps/map_431.jpg",
+  "pk": [
+   10,
+   16115152,
+   92761
+  ]
+ },
+ {
+  "id": 432,
+  "plc": "LIB:V-LCCGW",
+  "title": "LCC PROFINET/ASi Gateway · tờ 4/5",
+  "file": "maps/map_432.jpg",
+  "pk": [
+   10,
+   16207913,
+   126797
+  ]
+ },
+ {
+  "id": 433,
+  "plc": "LIB:V-LCCGW",
+  "title": "LCC PROFINET/ASi Gateway · tờ 5/5",
+  "file": "maps/map_433.jpg",
+  "pk": [
+   10,
+   16334710,
+   108232
+  ]
+ },
+ {
+  "id": 434,
+  "plc": "LIB:V-LCCIL1",
+  "title": "LCC Interlock Safety Gate 1 Input · tờ 1/5",
+  "file": "maps/map_434.jpg",
+  "pk": [
+   10,
+   16442942,
+   162283
+  ]
+ },
+ {
+  "id": 435,
+  "plc": "LIB:V-LCCIL1",
+  "title": "LCC Interlock Safety Gate 1 Input · tờ 2/5",
+  "file": "maps/map_435.jpg",
+  "pk": [
+   10,
+   16605225,
+   135357
+  ]
+ },
+ {
+  "id": 436,
+  "plc": "LIB:V-LCCIL1",
+  "title": "LCC Interlock Safety Gate 1 Input · tờ 3/5",
+  "file": "maps/map_436.jpg",
+  "pk": [
+   10,
+   16740582,
+   94266
+  ]
+ },
+ {
+  "id": 437,
+  "plc": "LIB:V-LCCIL1",
+  "title": "LCC Interlock Safety Gate 1 Input · tờ 4/5",
+  "file": "maps/map_437.jpg",
+  "pk": [
+   10,
+   16834848,
+   127511
+  ]
+ },
+ {
+  "id": 438,
+  "plc": "LIB:V-LCCIL1",
+  "title": "LCC Interlock Safety Gate 1 Input · tờ 5/5",
+  "file": "maps/map_438.jpg",
+  "pk": [
+   10,
+   16962359,
+   90248
+  ]
+ },
+ {
+  "id": 439,
+  "plc": "LIB:V-LCCPSU",
+  "title": "LCC PSU 24V/48VDC · tờ 1/4",
+  "file": "maps/map_439.jpg",
+  "pk": [
+   10,
+   17052607,
+   162019
+  ]
+ },
+ {
+  "id": 440,
+  "plc": "LIB:V-LCCPSU",
+  "title": "LCC PSU 24V/48VDC · tờ 2/4",
+  "file": "maps/map_440.jpg",
+  "pk": [
+   10,
+   17214626,
+   138479
+  ]
+ },
+ {
+  "id": 441,
+  "plc": "LIB:V-LCCPSU",
+  "title": "LCC PSU 24V/48VDC · tờ 3/4",
+  "file": "maps/map_441.jpg",
+  "pk": [
+   10,
+   17353105,
+   94219
+  ]
+ },
+ {
+  "id": 442,
+  "plc": "LIB:V-LCCPSU",
+  "title": "LCC PSU 24V/48VDC · tờ 4/4",
+  "file": "maps/map_442.jpg",
+  "pk": [
+   10,
+   17447324,
+   146429
+  ]
+ },
+ {
+  "id": 443,
+  "plc": "LIB:V-LCCIL",
+  "title": "LCC Interlock Safety Gate · tờ 1/6",
+  "file": "maps/map_443.jpg",
+  "pk": [
+   10,
+   17593753,
+   160796
+  ]
+ },
+ {
+  "id": 444,
+  "plc": "LIB:V-LCCIL",
+  "title": "LCC Interlock Safety Gate · tờ 2/6",
+  "file": "maps/map_444.jpg",
+  "pk": [
+   10,
+   17754549,
+   134163
+  ]
+ },
+ {
+  "id": 445,
+  "plc": "LIB:V-LCCIL",
+  "title": "LCC Interlock Safety Gate · tờ 3/6",
+  "file": "maps/map_445.jpg",
+  "pk": [
+   10,
+   17888712,
+   94082
+  ]
+ },
+ {
+  "id": 446,
+  "plc": "LIB:V-LCCIL",
+  "title": "LCC Interlock Safety Gate · tờ 4/6",
+  "file": "maps/map_446.jpg",
+  "pk": [
+   10,
+   17982794,
+   102098
+  ]
+ },
+ {
+  "id": 447,
+  "plc": "LIB:V-LCCIL",
+  "title": "LCC Interlock Safety Gate · tờ 5/6",
+  "file": "maps/map_447.jpg",
+  "pk": [
+   10,
+   18084892,
+   146860
+  ]
+ },
+ {
+  "id": 448,
+  "plc": "LIB:V-LCCIL",
+  "title": "LCC Interlock Safety Gate · tờ 6/6",
+  "file": "maps/map_448.jpg",
+  "pk": [
+   10,
+   18231752,
+   93613
+  ]
+ },
+ {
+  "id": 449,
+  "plc": "LIB:V-LCCES8",
+  "title": "LCC profisafe e-stop 8I/4Q · tờ 1/4",
+  "file": "maps/map_449.jpg",
+  "pk": [
+   10,
+   18325365,
+   169380
+  ]
+ },
+ {
+  "id": 450,
+  "plc": "LIB:V-LCCES8",
+  "title": "LCC profisafe e-stop 8I/4Q · tờ 2/4",
+  "file": "maps/map_450.jpg",
+  "pk": [
+   10,
+   18494745,
+   143404
+  ]
+ },
+ {
+  "id": 451,
+  "plc": "LIB:V-LCCES8",
+  "title": "LCC profisafe e-stop 8I/4Q · tờ 3/4",
+  "file": "maps/map_451.jpg",
+  "pk": [
+   10,
+   18638149,
+   95106
+  ]
+ },
+ {
+  "id": 452,
+  "plc": "LIB:V-LCCES8",
+  "title": "LCC profisafe e-stop 8I/4Q · tờ 4/4",
+  "file": "maps/map_452.jpg",
+  "pk": [
+   10,
+   18733255,
+   148126
+  ]
+ },
+ {
+  "id": 453,
+  "plc": "LIB:V-LCCES16",
+  "title": "LCC profisafe e-stop 16I · tờ 1/4",
+  "file": "maps/map_453.jpg",
+  "pk": [
+   10,
+   18881381,
+   169016
+  ]
+ },
+ {
+  "id": 454,
+  "plc": "LIB:V-LCCES16",
+  "title": "LCC profisafe e-stop 16I · tờ 2/4",
+  "file": "maps/map_454.jpg",
+  "pk": [
+   10,
+   19050397,
+   143244
+  ]
+ },
+ {
+  "id": 455,
+  "plc": "LIB:V-LCCES16",
+  "title": "LCC profisafe e-stop 16I · tờ 3/4",
+  "file": "maps/map_455.jpg",
+  "pk": [
+   10,
+   19193641,
+   94981
+  ]
+ },
+ {
+  "id": 456,
+  "plc": "LIB:V-LCCES16",
+  "title": "LCC profisafe e-stop 16I · tờ 4/4",
+  "file": "maps/map_456.jpg",
+  "pk": [
+   10,
+   19288622,
+   141561
+  ]
+ },
+ {
+  "id": 457,
+  "plc": "LIB:V-LCCSW",
+  "title": "LCC Profisafe PN Switch · tờ 1/6",
+  "file": "maps/map_457.jpg",
+  "pk": [
+   10,
+   19430183,
+   163088
+  ]
+ },
+ {
+  "id": 458,
+  "plc": "LIB:V-LCCSW",
+  "title": "LCC Profisafe PN Switch · tờ 2/6",
+  "file": "maps/map_458.jpg",
+  "pk": [
+   10,
+   19593271,
+   131435
+  ]
+ },
+ {
+  "id": 459,
+  "plc": "LIB:V-LCCSW",
+  "title": "LCC Profisafe PN Switch · tờ 3/6",
+  "file": "maps/map_459.jpg",
+  "pk": [
+   10,
+   19724706,
+   92605
+  ]
+ },
+ {
+  "id": 460,
+  "plc": "LIB:V-LCCSW",
+  "title": "LCC Profisafe PN Switch · tờ 4/6",
+  "file": "maps/map_460.jpg",
+  "pk": [
+   10,
+   19817311,
+   91809
+  ]
+ },
+ {
+  "id": 461,
+  "plc": "LIB:V-LCCSW",
+  "title": "LCC Profisafe PN Switch · tờ 5/6",
+  "file": "maps/map_461.jpg",
+  "pk": [
+   10,
+   19909120,
+   90611
+  ]
+ },
+ {
+  "id": 462,
+  "plc": "LIB:V-LCCSW",
+  "title": "LCC Profisafe PN Switch · tờ 6/6",
+  "file": "maps/map_462.jpg",
+  "pk": [
+   10,
+   19999731,
+   84554
+  ]
+ },
+ {
+  "id": 463,
+  "plc": "LIB:V-LMS06",
+  "title": "LMS06 · tờ 1/6",
+  "file": "maps/map_463.jpg",
+  "pk": [
+   10,
+   20084285,
+   190578
+  ]
+ },
+ {
+  "id": 464,
+  "plc": "LIB:V-LMS06",
+  "title": "LMS06 · tờ 2/6",
+  "file": "maps/map_464.jpg",
+  "pk": [
+   10,
+   20274863,
+   158129
+  ]
+ },
+ {
+  "id": 465,
+  "plc": "LIB:V-LMS06",
+  "title": "LMS06 · tờ 3/6",
+  "file": "maps/map_465.jpg",
+  "pk": [
+   10,
+   20432992,
+   112335
+  ]
+ },
+ {
+  "id": 466,
+  "plc": "LIB:V-LMS06",
+  "title": "LMS06 · tờ 4/6",
+  "file": "maps/map_466.jpg",
+  "pk": [
+   10,
+   20545327,
+   112403
+  ]
+ },
+ {
+  "id": 467,
+  "plc": "LIB:V-LMS06",
+  "title": "LMS06 · tờ 5/6",
+  "file": "maps/map_467.jpg",
+  "pk": [
+   10,
+   20657730,
+   131035
+  ]
+ },
+ {
+  "id": 468,
+  "plc": "LIB:V-LMS06",
+  "title": "LMS06 · tờ 6/6",
+  "file": "maps/map_468.jpg",
+  "pk": [
+   10,
+   20788765,
+   123493
+  ]
+ },
+ {
+  "id": 469,
+  "plc": "LIB:V-LCCCOUP",
+  "title": "LCC Profisafe PN/PN coupler · tờ 1/4",
+  "file": "maps/map_469.jpg",
+  "pk": [
+   10,
+   20912258,
+   164023
+  ]
+ },
+ {
+  "id": 470,
+  "plc": "LIB:V-LCCCOUP",
+  "title": "LCC Profisafe PN/PN coupler · tờ 2/4",
+  "file": "maps/map_470.jpg",
+  "pk": [
+   10,
+   21076281,
+   137682
+  ]
+ },
+ {
+  "id": 471,
+  "plc": "LIB:V-LCCCOUP",
+  "title": "LCC Profisafe PN/PN coupler · tờ 3/4",
+  "file": "maps/map_471.jpg",
+  "pk": [
+   10,
+   21213963,
+   93065
+  ]
+ },
+ {
+  "id": 472,
+  "plc": "LIB:V-LCCCOUP",
+  "title": "LCC Profisafe PN/PN coupler · tờ 4/4",
+  "file": "maps/map_472.jpg",
+  "pk": [
+   10,
+   21307028,
+   138870
+  ]
+ },
+ {
+  "id": 473,
+  "plc": "LIB:V-SHUTTER",
+  "title": "Shutter Interface Control Box · tờ 1/4",
+  "file": "maps/map_473.jpg",
+  "pk": [
+   10,
+   21445898,
+   159302
+  ]
+ },
+ {
+  "id": 474,
+  "plc": "LIB:V-SHUTTER",
+  "title": "Shutter Interface Control Box · tờ 2/4",
+  "file": "maps/map_474.jpg",
+  "pk": [
+   10,
+   21605200,
+   174689
+  ]
+ },
+ {
+  "id": 475,
+  "plc": "LIB:V-SHUTTER",
+  "title": "Shutter Interface Control Box · tờ 3/4",
+  "file": "maps/map_475.jpg",
+  "pk": [
+   10,
+   21779889,
+   66285
+  ]
+ },
+ {
+  "id": 476,
+  "plc": "LIB:V-SHUTTER",
+  "title": "Shutter Interface Control Box · tờ 4/4",
+  "file": "maps/map_476.jpg",
+  "pk": [
+   10,
+   21846174,
+   119313
+  ]
+ },
+ {
+  "id": 477,
+  "plc": "LIB:RFA-0170C",
+  "title": "Trang 1/7 (tr.1)",
+  "file": "maps/map_477.jpg",
+  "pk": [
+   10,
+   21965487,
+   298163
+  ]
+ },
+ {
+  "id": 478,
+  "plc": "LIB:RFA-0170C",
+  "title": "Trang 2/7 (tr.2)",
+  "file": "maps/map_478.jpg",
+  "pk": [
+   10,
+   22263650,
+   216331
+  ]
+ },
+ {
+  "id": 479,
+  "plc": "LIB:RFA-0170C",
+  "title": "Trang 3/7 (tr.3)",
+  "file": "maps/map_479.jpg",
+  "pk": [
+   10,
+   22479981,
+   199550
+  ]
+ },
+ {
+  "id": 480,
+  "plc": "LIB:RFA-0170C",
+  "title": "Trang 4/7 (tr.4)",
+  "file": "maps/map_480.jpg",
+  "pk": [
+   10,
+   22679531,
+   132624
+  ]
+ },
+ {
+  "id": 481,
+  "plc": "LIB:RFA-0170C",
+  "title": "Trang 5/7 (tr.5)",
+  "file": "maps/map_481.jpg",
+  "pk": [
+   10,
+   22812155,
+   190397
+  ]
+ },
+ {
+  "id": 482,
+  "plc": "LIB:RFA-0170C",
+  "title": "Trang 6/7 (tr.6)",
+  "file": "maps/map_482.jpg",
+  "pk": [
+   10,
+   23002552,
+   178653
+  ]
+ },
+ {
+  "id": 483,
+  "plc": "LIB:RFA-0170C",
+  "title": "Trang 7/7 (tr.7)",
+  "file": "maps/map_483.jpg",
+  "pk": [
+   10,
+   23181205,
+   227402
+  ]
+ },
+ {
+  "id": 484,
+  "plc": "LIB:RFA-0171C",
+  "title": "Trang 1/7 (tr.1)",
+  "file": "maps/map_484.jpg",
+  "pk": [
+   10,
+   23408607,
+   296889
+  ]
+ },
+ {
+  "id": 485,
+  "plc": "LIB:RFA-0171C",
+  "title": "Trang 2/7 (tr.2)",
+  "file": "maps/map_485.jpg",
+  "pk": [
+   10,
+   23705496,
+   218937
+  ]
+ },
+ {
+  "id": 486,
+  "plc": "LIB:RFA-0171C",
+  "title": "Trang 3/7 (tr.3)",
+  "file": "maps/map_486.jpg",
+  "pk": [
+   11,
+   0,
+   178197
+  ]
+ },
+ {
+  "id": 487,
+  "plc": "LIB:RFA-0171C",
+  "title": "Trang 4/7 (tr.4)",
+  "file": "maps/map_487.jpg",
+  "pk": [
+   11,
+   178197,
+   165202
+  ]
+ },
+ {
+  "id": 488,
+  "plc": "LIB:RFA-0171C",
+  "title": "Trang 5/7 (tr.5)",
+  "file": "maps/map_488.jpg",
+  "pk": [
+   11,
+   343399,
+   186737
+  ]
+ },
+ {
+  "id": 489,
+  "plc": "LIB:RFA-0171C",
+  "title": "Trang 6/7 (tr.6)",
+  "file": "maps/map_489.jpg",
+  "pk": [
+   11,
+   530136,
+   174946
+  ]
+ },
+ {
+  "id": 490,
+  "plc": "LIB:RFA-0171C",
+  "title": "Trang 7/7 (tr.7)",
+  "file": "maps/map_490.jpg",
+  "pk": [
+   11,
+   705082,
+   220337
+  ]
+ },
+ {
+  "id": 491,
+  "plc": "LIB:RFA-0172C",
+  "title": "Trang 1/7 (tr.1)",
+  "file": "maps/map_491.jpg",
+  "pk": [
+   11,
+   925419,
+   284170
+  ]
+ },
+ {
+  "id": 492,
+  "plc": "LIB:RFA-0172C",
+  "title": "Trang 2/7 (tr.2)",
+  "file": "maps/map_492.jpg",
+  "pk": [
+   11,
+   1209589,
+   207749
+  ]
+ },
+ {
+  "id": 493,
+  "plc": "LIB:RFA-0172C",
+  "title": "Trang 3/7 (tr.3)",
+  "file": "maps/map_493.jpg",
+  "pk": [
+   11,
+   1417338,
+   176605
+  ]
+ },
+ {
+  "id": 494,
+  "plc": "LIB:RFA-0172C",
+  "title": "Trang 4/7 (tr.4)",
+  "file": "maps/map_494.jpg",
+  "pk": [
+   11,
+   1593943,
+   161903
+  ]
+ },
+ {
+  "id": 495,
+  "plc": "LIB:RFA-0172C",
+  "title": "Trang 5/7 (tr.5)",
+  "file": "maps/map_495.jpg",
+  "pk": [
+   11,
+   1755846,
+   188767
+  ]
+ },
+ {
+  "id": 496,
+  "plc": "LIB:RFA-0172C",
+  "title": "Trang 6/7 (tr.6)",
+  "file": "maps/map_496.jpg",
+  "pk": [
+   11,
+   1944613,
+   171317
+  ]
+ },
+ {
+  "id": 497,
+  "plc": "LIB:RFA-0172C",
+  "title": "Trang 7/7 (tr.7)",
+  "file": "maps/map_497.jpg",
+  "pk": [
+   11,
+   2115930,
+   227401
+  ]
+ },
+ {
+  "id": 498,
+  "plc": "LIB:RFA-0175C",
+  "title": "Trang 1/7 (tr.1)",
+  "file": "maps/map_498.jpg",
+  "pk": [
+   11,
+   2343331,
+   285527
+  ]
+ },
+ {
+  "id": 499,
+  "plc": "LIB:RFA-0175C",
+  "title": "Trang 2/7 (tr.2)",
+  "file": "maps/map_499.jpg",
+  "pk": [
+   11,
+   2628858,
+   203707
+  ]
+ },
+ {
+  "id": 500,
+  "plc": "LIB:RFA-0175C",
+  "title": "Trang 3/7 (tr.3)",
+  "file": "maps/map_500.jpg",
+  "pk": [
+   11,
+   2832565,
+   165070
+  ]
+ },
+ {
+  "id": 501,
+  "plc": "LIB:RFA-0175C",
+  "title": "Trang 4/7 (tr.4)",
+  "file": "maps/map_501.jpg",
+  "pk": [
+   11,
+   2997635,
+   49291
+  ]
+ },
+ {
+  "id": 502,
+  "plc": "LIB:RFA-0175C",
+  "title": "Trang 5/7 (tr.5)",
+  "file": "maps/map_502.jpg",
+  "pk": [
+   11,
+   3046926,
+   178065
+  ]
+ },
+ {
+  "id": 503,
+  "plc": "LIB:RFA-0175C",
+  "title": "Trang 6/7 (tr.6)",
+  "file": "maps/map_503.jpg",
+  "pk": [
+   11,
+   3224991,
+   167169
+  ]
+ },
+ {
+  "id": 504,
+  "plc": "LIB:RFA-0175C",
+  "title": "Trang 7/7 (tr.7)",
+  "file": "maps/map_504.jpg",
+  "pk": [
+   11,
+   3392160,
+   235048
+  ]
+ },
+ {
+  "id": 505,
+  "plc": "LIB:RFA-0173A",
+  "title": "Trang 1/13 (tr.1)",
+  "file": "maps/map_505.jpg",
+  "pk": [
+   11,
+   3627208,
+   284171
+  ]
+ },
+ {
+  "id": 506,
+  "plc": "LIB:RFA-0173A",
+  "title": "Trang 2/13 (tr.2)",
+  "file": "maps/map_506.jpg",
+  "pk": [
+   11,
+   3911379,
+   220464
+  ]
+ },
+ {
+  "id": 507,
+  "plc": "LIB:RFA-0173A",
+  "title": "Trang 3/13 (tr.3)",
+  "file": "maps/map_507.jpg",
+  "pk": [
+   11,
+   4131843,
+   160460
+  ]
+ },
+ {
+  "id": 508,
+  "plc": "LIB:RFA-0173A",
+  "title": "Trang 4/13 (tr.4)",
+  "file": "maps/map_508.jpg",
+  "pk": [
+   11,
+   4292303,
+   181750
+  ]
+ },
+ {
+  "id": 509,
+  "plc": "LIB:RFA-0173A",
+  "title": "Trang 5/13 (tr.5)",
+  "file": "maps/map_509.jpg",
+  "pk": [
+   11,
+   4474053,
+   166989
+  ]
+ },
+ {
+  "id": 510,
+  "plc": "LIB:RFA-0173A",
+  "title": "Trang 6/13 (tr.6)",
+  "file": "maps/map_510.jpg",
+  "pk": [
+   11,
+   4641042,
+   151068
+  ]
+ },
+ {
+  "id": 511,
+  "plc": "LIB:RFA-0173A",
+  "title": "Trang 7/13 (tr.7)",
+  "file": "maps/map_511.jpg",
+  "pk": [
+   11,
+   4792110,
+   118456
+  ]
+ },
+ {
+  "id": 512,
+  "plc": "LIB:RFA-0173A",
+  "title": "Trang 8/13 (tr.8)",
+  "file": "maps/map_512.jpg",
+  "pk": [
+   11,
+   4910566,
+   129047
+  ]
+ },
+ {
+  "id": 513,
+  "plc": "LIB:RFA-0173A",
+  "title": "Trang 9/13 (tr.9)",
+  "file": "maps/map_513.jpg",
+  "pk": [
+   11,
+   5039613,
+   135459
+  ]
+ },
+ {
+  "id": 514,
+  "plc": "LIB:RFA-0173A",
+  "title": "Trang 10/13 (tr.10)",
+  "file": "maps/map_514.jpg",
+  "pk": [
+   11,
+   5175072,
+   112038
+  ]
+ },
+ {
+  "id": 515,
+  "plc": "LIB:RFA-0173A",
+  "title": "Trang 11/13 (tr.11)",
+  "file": "maps/map_515.jpg",
+  "pk": [
+   11,
+   5287110,
+   108296
+  ]
+ },
+ {
+  "id": 516,
+  "plc": "LIB:RFA-0173A",
+  "title": "Trang 12/13 (tr.12)",
+  "file": "maps/map_516.jpg",
+  "pk": [
+   11,
+   5395406,
+   131997
+  ]
+ },
+ {
+  "id": 517,
+  "plc": "LIB:RFA-0173A",
+  "title": "Trang 13/13 (tr.13)",
+  "file": "maps/map_517.jpg",
+  "pk": [
+   11,
+   5527403,
+   129382
+  ]
+ },
+ {
+  "id": 518,
+  "plc": "LIB:RFA-0173B",
+  "title": "Trang 1/14 (tr.1)",
+  "file": "maps/map_518.jpg",
+  "pk": [
+   11,
+   5656785,
+   282067
+  ]
+ },
+ {
+  "id": 519,
+  "plc": "LIB:RFA-0173B",
+  "title": "Trang 2/14 (tr.2)",
+  "file": "maps/map_519.jpg",
+  "pk": [
+   11,
+   5938852,
+   222772
+  ]
+ },
+ {
+  "id": 520,
+  "plc": "LIB:RFA-0173B",
+  "title": "Trang 3/14 (tr.3)",
+  "file": "maps/map_520.jpg",
+  "pk": [
+   11,
+   6161624,
+   187996
+  ]
+ },
+ {
+  "id": 521,
+  "plc": "LIB:RFA-0173B",
+  "title": "Trang 4/14 (tr.4)",
+  "file": "maps/map_521.jpg",
+  "pk": [
+   11,
+   6349620,
+   205562
+  ]
+ },
+ {
+  "id": 522,
+  "plc": "LIB:RFA-0173B",
+  "title": "Trang 5/14 (tr.5)",
+  "file": "maps/map_522.jpg",
+  "pk": [
+   11,
+   6555182,
+   94940
+  ]
+ },
+ {
+  "id": 523,
+  "plc": "LIB:RFA-0173B",
+  "title": "Trang 6/14 (tr.6)",
+  "file": "maps/map_523.jpg",
+  "pk": [
+   11,
+   6650122,
+   191565
+  ]
+ },
+ {
+  "id": 524,
+  "plc": "LIB:RFA-0173B",
+  "title": "Trang 7/14 (tr.7)",
+  "file": "maps/map_524.jpg",
+  "pk": [
+   11,
+   6841687,
+   176428
+  ]
+ },
+ {
+  "id": 525,
+  "plc": "LIB:RFA-0173B",
+  "title": "Trang 8/14 (tr.8)",
+  "file": "maps/map_525.jpg",
+  "pk": [
+   11,
+   7018115,
+   121106
+  ]
+ },
+ {
+  "id": 526,
+  "plc": "LIB:RFA-0173B",
+  "title": "Trang 9/14 (tr.9)",
+  "file": "maps/map_526.jpg",
+  "pk": [
+   11,
+   7139221,
+   148457
+  ]
+ },
+ {
+  "id": 527,
+  "plc": "LIB:RFA-0173B",
+  "title": "Trang 10/14 (tr.10)",
+  "file": "maps/map_527.jpg",
+  "pk": [
+   11,
+   7287678,
+   167225
+  ]
+ },
+ {
+  "id": 528,
+  "plc": "LIB:RFA-0173B",
+  "title": "Trang 11/14 (tr.11)",
+  "file": "maps/map_528.jpg",
+  "pk": [
+   11,
+   7454903,
+   131912
+  ]
+ },
+ {
+  "id": 529,
+  "plc": "LIB:RFA-0173B",
+  "title": "Trang 12/14 (tr.12)",
+  "file": "maps/map_529.jpg",
+  "pk": [
+   11,
+   7586815,
+   127708
+  ]
+ },
+ {
+  "id": 530,
+  "plc": "LIB:RFA-0173B",
+  "title": "Trang 13/14 (tr.13)",
+  "file": "maps/map_530.jpg",
+  "pk": [
+   11,
+   7714523,
+   154912
+  ]
+ },
+ {
+  "id": 531,
+  "plc": "LIB:RFA-0173B",
+  "title": "Trang 14/14 (tr.14)",
+  "file": "maps/map_531.jpg",
+  "pk": [
+   11,
+   7869435,
+   171650
+  ]
+ },
+ {
+  "id": 532,
+  "plc": "LIB:RFA-0173BEM",
+  "title": "Trang 1/2 (tr.1)",
+  "file": "maps/map_532.jpg",
+  "pk": [
+   11,
+   8041085,
+   199324
+  ]
+ },
+ {
+  "id": 533,
+  "plc": "LIB:RFA-0173BEM",
+  "title": "Trang 2/2 (tr.2)",
+  "file": "maps/map_533.jpg",
+  "pk": [
+   11,
+   8240409,
+   177811
+  ]
+ },
+ {
+  "id": 534,
+  "plc": "LIB:RFA-0317B",
+  "title": "Trang 1/6 (tr.1)",
+  "file": "maps/map_534.jpg",
+  "pk": [
+   11,
+   8418220,
+   285567
+  ]
+ },
+ {
+  "id": 535,
+  "plc": "LIB:RFA-0317B",
+  "title": "Trang 2/6 (tr.2)",
+  "file": "maps/map_535.jpg",
+  "pk": [
+   11,
+   8703787,
+   218408
+  ]
+ },
+ {
+  "id": 536,
+  "plc": "LIB:RFA-0317B",
+  "title": "Trang 3/6 (tr.3)",
+  "file": "maps/map_536.jpg",
+  "pk": [
+   11,
+   8922195,
+   81677
+  ]
+ },
+ {
+  "id": 537,
+  "plc": "LIB:RFA-0317B",
+  "title": "Trang 4/6 (tr.4)",
+  "file": "maps/map_537.jpg",
+  "pk": [
+   11,
+   9003872,
+   180835
+  ]
+ },
+ {
+  "id": 538,
+  "plc": "LIB:RFA-0317B",
+  "title": "Trang 5/6 (tr.5)",
+  "file": "maps/map_538.jpg",
+  "pk": [
+   11,
+   9184707,
+   169163
+  ]
+ },
+ {
+  "id": 539,
+  "plc": "LIB:RFA-0317B",
+  "title": "Trang 6/6 (tr.6)",
+  "file": "maps/map_539.jpg",
+  "pk": [
+   11,
+   9353870,
+   90510
+  ]
+ },
+ {
+  "id": 540,
+  "plc": "LIB:RFA-0382",
+  "title": "Trang 1/3 (tr.1)",
+  "file": "maps/map_540.jpg",
+  "pk": [
+   11,
+   9444380,
+   388823
+  ]
+ },
+ {
+  "id": 541,
+  "plc": "LIB:RFA-0382",
+  "title": "Trang 2/3 (tr.2)",
+  "file": "maps/map_541.jpg",
+  "pk": [
+   11,
+   9833203,
+   258500
+  ]
+ },
+ {
+  "id": 542,
+  "plc": "LIB:RFA-0382",
+  "title": "Trang 3/3 (tr.3)",
+  "file": "maps/map_542.jpg",
+  "pk": [
+   11,
+   10091703,
+   271383
+  ]
+ },
+ {
+  "id": 543,
+  "plc": "LIB:RFA-0617",
+  "title": "Trang 1/12 (tr.1)",
+  "file": "maps/map_543.jpg",
+  "pk": [
+   11,
+   10363086,
+   271385
+  ]
+ },
+ {
+  "id": 544,
+  "plc": "LIB:RFA-0617",
+  "title": "Trang 2/12 (tr.2)",
+  "file": "maps/map_544.jpg",
+  "pk": [
+   11,
+   10634471,
+   121791
+  ]
+ },
+ {
+  "id": 545,
+  "plc": "LIB:RFA-0617",
+  "title": "Trang 3/12 (tr.3)",
+  "file": "maps/map_545.jpg",
+  "pk": [
+   11,
+   10756262,
+   154350
+  ]
+ },
+ {
+  "id": 546,
+  "plc": "LIB:RFA-0617",
+  "title": "Trang 4/12 (tr.4)",
+  "file": "maps/map_546.jpg",
+  "pk": [
+   11,
+   10910612,
+   190695
+  ]
+ },
+ {
+  "id": 547,
+  "plc": "LIB:RFA-0617",
+  "title": "Trang 5/12 (tr.5)",
+  "file": "maps/map_547.jpg",
+  "pk": [
+   11,
+   11101307,
+   181996
+  ]
+ },
+ {
+  "id": 548,
+  "plc": "LIB:RFA-0617",
+  "title": "Trang 6/12 (tr.6)",
+  "file": "maps/map_548.jpg",
+  "pk": [
+   11,
+   11283303,
+   143540
+  ]
+ },
+ {
+  "id": 549,
+  "plc": "LIB:RFA-0617",
+  "title": "Trang 7/12 (tr.7)",
+  "file": "maps/map_549.jpg",
+  "pk": [
+   11,
+   11426843,
+   139035
+  ]
+ },
+ {
+  "id": 550,
+  "plc": "LIB:RFA-0617",
+  "title": "Trang 8/12 (tr.8)",
+  "file": "maps/map_550.jpg",
+  "pk": [
+   11,
+   11565878,
+   164979
+  ]
+ },
+ {
+  "id": 551,
+  "plc": "LIB:RFA-0617",
+  "title": "Trang 9/12 (tr.9)",
+  "file": "maps/map_551.jpg",
+  "pk": [
+   11,
+   11730857,
+   227548
+  ]
+ },
+ {
+  "id": 552,
+  "plc": "LIB:RFA-0617",
+  "title": "Trang 10/12 (tr.10)",
+  "file": "maps/map_552.jpg",
+  "pk": [
+   11,
+   11958405,
+   226435
+  ]
+ },
+ {
+  "id": 553,
+  "plc": "LIB:RFA-0617",
+  "title": "Trang 11/12 (tr.11)",
+  "file": "maps/map_553.jpg",
+  "pk": [
+   11,
+   12184840,
+   227550
+  ]
+ },
+ {
+  "id": 554,
+  "plc": "LIB:RFA-0617",
+  "title": "Trang 12/12 (tr.12)",
+  "file": "maps/map_554.jpg",
+  "pk": [
+   11,
+   12412390,
+   227024
+  ]
+ }
+]

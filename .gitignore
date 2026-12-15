@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+*.tmp
+node_modules/
+_site/
+maps_src/
+.github/
