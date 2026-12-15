@@ -1,0 +1,7 @@
+.git
+.github
+tools
+README.md
+CHANGELOG.md
+wrangler.jsonc
+.assetsignore
